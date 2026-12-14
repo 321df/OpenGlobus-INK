@@ -20,5 +20,15 @@ with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
         dst.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(root/name,dst)
         z.write(dst,'OpenGlobus-Viewer/'+name)
+# GitHub Pages serves raw Markdown as downloads. Use the rendered docs on
+# GitHub when online and keep relative file links inside the offline ZIP.
+for page in ('Viewer/index.html','Viewer/bench.html'):
+    file=site/page
+    source=file.read_text(encoding='utf8')
+    source=source.replace('</head>', '<link rel="icon" href="../assets/mark.svg">\n</head>')
+    source=source.replace('../docs/experiments.md','https://github.com/321df/OpenGlobus-INK/blob/main/docs/experiments.md')
+    file.write_bytes(source.encode())
+app=site/'Viewer/app.js'
+app.write_bytes(app.read_bytes().replace(b'../README.md',b'https://github.com/321df/OpenGlobus-INK#readme'))
 (site/'.nojekyll').touch()
 print(archive,archive.stat().st_size,'bytes',len(names),'files')
