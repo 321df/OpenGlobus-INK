@@ -21,11 +21,11 @@ python tools/site.py
 | `python tools/rebuild.py --only assembly` | 读取主模型，提取静止姿态，按 `Assembly/Source/score.json` 生成场景并复查 1,920 帧。 |
 | `python tools/rebuild.py --only bench` | 从主模型提取惯量，匹配基线并制作回放。 |
 | `python tools/rebuild.py --only web` | 从主模型导出网页几何，打包并比较 Blender 和 JS 的运动结果。需先运行 npm ci。 |
-| `python tools/rebuild.py --only pictures` | 使用主模型与装配工程渲染九张图和 98 帧预览，需 FFmpeg 或 imageio-ffmpeg。 |
+| `python tools/rebuild.py --only pictures` | 使用主模型与装配工程渲染十张图和 98 帧预览，需 FFmpeg 或 imageio-ffmpeg。 |
 
 默认执行前四项。设置 `BLENDER` 环境变量或追加 `--blender` 可以指定 Blender。已有发布版主模型时可直接重建网页。网页导出保留 `Source/Web/fixtures/landing.js` 中的实验轨迹。离线包输出到 `build/OpenGlobus-Viewer.zip`，静态站点位于 `build/site`。打包脚本按本版的 33 个几何块和 7 张贴图整理，改变模型后请核对块数。
 
-`tools/grid.py` 可用 Pillow 单独生成经纬网底图。底稿已内嵌纹理，改图后须同步更新 Blender 内打包的图片和 `Source/Ink` 的对应文件。重建从现有网格开始，包含手工构造和早期迭代保留的结构。输出文件的二进制哈希可能因软件版本、路径和运行环境变化。
+球面使用 [8640 × 4320 地形贴图](https://github.com/321df/OpenGlobus-INK/blob/v0.9.1/Source/Ink/Globus_relief.jpg)。底稿和发布工程均已内嵌。重建主模型时会读取并核对该图。更改贴图请参阅[制图说明](map.md)。`tools/grid.py` 仅输出 `build/UV-test.jpg` 用于排查坐标方向。重建从现有网格开始，包含手工构造和早期迭代保留的结构。输出文件的二进制哈希可能因软件版本、路径和运行环境变化。
 
 ## C++ 数值回归
 
