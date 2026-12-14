@@ -8,7 +8,7 @@ globalThis.GA_chunk=(name,data)=>{
 function script(name){
  return new Promise((resolve,reject)=>{
   const elem=document.createElement('script')
-  elem.src='./data/'+name+'.js'
+  elem.src='./data/'+name+'.js'+(location.protocol!=='file:' && (name==='table'||name.startsWith('img'))?'?v=091':'')
   elem.onload=()=>{resolve(slots.get(name));slots.delete(name);elem.remove()}
   elem.onerror=()=>reject(new Error('无法载入 '+name+'，请保留 Viewer/data 目录'))
   document.head.appendChild(elem)
@@ -53,7 +53,9 @@ export async function load(progress,cap){
     packs[i]=ab
    }else{
     const k=i-parts.length
-    textures[k]=await picture(src.images[k][0],cap.maxTextureSize,Math.min(8,cap.getMaxAnisotropy()))
+    const reduced=new URLSearchParams(location.search).get('lite')==='1'||matchMedia('(max-width: 760px)').matches
+    const limit=reduced?Math.min(4096,cap.maxTextureSize):cap.maxTextureSize
+    textures[k]=await picture(src.images[k][0],limit,Math.min(8,cap.getMaxAnisotropy()))
    }
    progress(.07+.8*++finished/(parts.length+src.images.length))
   }

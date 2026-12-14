@@ -25,7 +25,7 @@
 <div class="instrument">
 <a class="photo" id="zoom" href="assets/02.jpg" target="_blank" rel="noopener"><img src="assets/02.jpg" id="hero" alt="前面板、地球仪、机芯和后盖沿安装方向展开" width="1800" height="1200" fetchpriority="high"></a>
 <div class="switch" role="group" aria-label="切换预览视角">
-<button data-v="0">整机</button><button data-v="1">去壳</button><button data-v="2" aria-pressed="true">拆解</button><button data-v="6">球内</button><button data-v="15">差速器</button>
+<button data-v="0">整机</button><button data-v="1">去壳</button><button data-v="2" aria-pressed="true">拆解</button><button data-v="4">地图</button><button data-v="6">球内</button><button data-v="15">差速器</button>
 </div></div>
 </section>
 <div class="split" id="demo">
@@ -41,8 +41,8 @@
 </div></section>
 <section class="split lab"><div class="feature"><div class="eyebrow"><i></i>03　/　动力学实验</div><h2>回零后，球架为何还有偏差？</h2><p>切换 12 V 落点工况，沿时间轴比较摆臂、球架和极轴。实验台回放 C++ 预计算数据，三维模型另提供手动运动学操控。</p><a href="Viewer/bench.html" class="jump">打开传动实验台 ↗</a></div><a href="Viewer/bench.html"><img src="assets/13.jpg" width="1800" height="1200" alt="落点电机与减速轮系" loading="lazy"></a></section>
 </main>
-<footer class="rail"><p>独立研究项目 · 可见结构按实物资料重建，隐藏连接与载荷参数含推定。公开版球面使用经纬网。</p>
-<div><a href="https://github.com/321df/OpenGlobus-INK">源代码</a><a href="https://github.com/321df/OpenGlobus-INK/releases/latest">离线下载</a><a href="References/Index.csv">资料索引</a><a href="https://github.com/321df/OpenGlobus-INK/blob/main/NOTICE.md">GPLv3 · CC BY-SA 4.0</a></div></footer>
+<footer class="rail"><p>独立研究项目 · 可见结构按实物资料重建，隐藏连接与载荷参数含推定。球面采用分层设色地形图，地名及台站标注含推定。</p>
+<div><a href="https://github.com/321df/OpenGlobus-INK">源代码</a><a href="https://github.com/321df/OpenGlobus-INK/releases/latest">离线下载</a><a href="References/Index.csv">资料索引</a><a href="https://github.com/321df/OpenGlobus-INK/blob/main/docs/map.md">制图说明</a><a href="https://github.com/321df/OpenGlobus-INK/blob/main/NOTICE.md">GPLv3 · CC BY-SA 4.0</a></div></footer>
 <script>
 const choices=[...document.querySelectorAll('.switch button')],view=document.getElementById('hero');
 choices.forEach(button=>button.addEventListener('click',()=>{

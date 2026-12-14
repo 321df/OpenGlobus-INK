@@ -10,12 +10,21 @@ def studio_finish():
   n=m.node_tree.nodes.new('ShaderNode'+t);n.location=(x,y);return n
  # New plate is packed, preserving UV lobes on the reversed hemisphere.
  old=b.images.get('atlas.jpg')
- im=b.images.load(str(Path(S)/'Ink/Globus_relief.jpg'),check_existing=True)
- im.pack()
+ src=Path(S)/'Ink/Globus_relief.jpg'
+ im=b.images.get(src.name)
+ if not im or not im.packed_file or im.packed_file.data!=src.read_bytes():
+  prev=im
+  im=b.images.load(str(src),check_existing=False)
+  im.filepath_raw='//Source/Ink/'+src.name
+  data=src.read_bytes()
+  im.pack(data=data,data_len=len(data))
+  if prev:
+   prev.user_remap(im);b.images.remove(prev)
+  im.name=src.name
  paper=get(22)
  tex=next(n for n in paper.node_tree.nodes if n.type=='TEX_IMAGE')
  tex.image=im;tex.extension='REPEAT';tex.interpolation='Linear'
- tex.label='OpenGlobus • coordinate grid'
+ tex.label='OpenGlobus • NOAA ETOPO2v2 / Natural Earth'
  if old and not old.users:b.images.remove(old)
  # Retain alternate brass, nickel and hard steel on the intermittent drive.
  for m in list(b.materials):

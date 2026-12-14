@@ -10,6 +10,12 @@
 |:--:|:--:|:--:|
 | [![裸机](assets/01.jpg)](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#1) | [![剖面](assets/06.jpg)](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#6) | [![差速器](assets/15.jpg)](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#15) |
 
+### 球面地图
+
+[![隔着观察罩看分层设色地形、俄文地名和十字准线](assets/04.jpg)](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#4)
+
+[进入地图近景](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#4) · [查看原始贴图](https://github.com/321df/OpenGlobus-INK/blob/v0.9.1/Source/Ink/Globus_relief.jpg) · [制图依据和局限](docs/map.md)
+
 ## 动手看一遍
 
 - 在 **观察** 里拖动「分层拆装」，找到球架背后的传动机架。切到 [12 号观察位](https://321df.github.io/OpenGlobus-INK/Viewer/index.html#12)，沿双孔梁找到横轴。点选零件可查看配合关系和资料编号。
@@ -20,7 +26,7 @@
 
 [![从机芯封装到地球仪试转。点击播放高清片段。](assets/assembly.gif)](https://321df.github.io/OpenGlobus-INK/#demo)
 
-上图节选自 80 秒装配工程。首屏和图版均由公开模型实渲。打开三维需加载约 80 MB 的本地几何与贴图，建议使用支持 WebGL 2 的桌面浏览器。网速较慢时可先看[高清短片](https://321df.github.io/OpenGlobus-INK/#demo)。
+上图节选自 80 秒装配工程。首屏和图版均由公开模型实渲。打开三维需加载约 85 MB 的本地几何与贴图，建议使用支持 WebGL 2 的桌面浏览器。网速较慢时可先看[高清短片](https://321df.github.io/OpenGlobus-INK/#demo)。
 
 | 下载 | 打开方法 |
 | --- | --- |
@@ -33,7 +39,7 @@
 
 ## 哪些能从实物中确认？
 
-以 Ken Shirriff [拆解研究](https://www.righto.com/2023/03/reverse-engineering-globus-ink-soviet.html)中的 ИНК-2С 为基准。公开版使用自绘经纬网球面。资料索引提供原作链接，未打包参考照片、视频、手册或游戏资源。
+以 Ken Shirriff [拆解研究](https://www.righto.com/2023/03/reverse-engineering-globus-ink-soviet.html)中的 ИНК-2С 为基准。地球仪使用项目原绘的 8640 × 4320 地形图。地名、着色及台站位置含推定。资料索引提供原作链接，未打包参考照片、视频、手册或游戏资源。
 
 [零件清单](Checks/Parts.csv)记录父级、安装位置、传动关系和证据。A 表示有直接依据的特征，B 表示可辨外形或布局，H 表示含工程推定。按对象主标记计，A 为 40，B 为 435，H 为 4,284。同一个件上可以同时有可见外形和推定尺寸。尤其是梁后连接、球内支架、齿数和载荷，仍需更多实物证据。请勿将模型用于实际导航或作为原厂加工图。
 

@@ -32,4 +32,5 @@ for lon in range(-180,181,30):
 for lon in range(-165,180,90):
  for lat in [-30,30]:
   x,y=xy(lon,lat);draw.ellipse((x-12,y-12,x+12,y+12),fill=ref,outline=(234,225,202),width=4)
-canvas.save(root/'Source'/'Ink'/'Globus_relief.jpg',quality=96,subsampling=0)
+(root/'build').mkdir(exist_ok=True)
+canvas.save(root/'build'/'UV-test.jpg',quality=96,subsampling=0)

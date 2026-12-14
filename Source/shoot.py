@@ -42,6 +42,6 @@ size(1800,1200,96)
 sc.render.use_persistent_data=True
 res=ROOT/'assets'
 res.mkdir(exist_ok=True)
-for i in (list(map(int,args[1:])) or [0,1,15,6,12,45,2,13,24]):
+for i in (list(map(int,args[1:])) or [0,1,15,4,6,12,45,2,13,24]):
  init(i)
  capture(res/f'{i:02d}.jpg')

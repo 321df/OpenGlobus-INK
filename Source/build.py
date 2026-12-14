@@ -151,7 +151,7 @@ for im in b.images:
   assert im.packed_file.data==savefile.read_bytes(),im.name
   im.filepath_raw='//Source/Ink/'+im.name
 run('manifest')
-sc['Edition']='OpenGlobus-INK • calibration sphere • CC BY-SA 4.0'
+sc['Edition']='OpenGlobus-INK • NOAA ETOPO2v2 / Natural Earth • CC BY-SA 4.0'
 for font in b.fonts:
  if font.packed_file:font.filepath='//third_party/LiberationSans-Bold.ttf'
 sc.render.use_persistent_data=False
