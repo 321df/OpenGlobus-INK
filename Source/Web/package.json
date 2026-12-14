@@ -1,0 +1,16 @@
+{
+  "name": "globus-atlas-ink2s",
+  "version": "0.9.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "verify": "node check.cjs && node bench_check.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "license": "GPL-3.0-only"
+}

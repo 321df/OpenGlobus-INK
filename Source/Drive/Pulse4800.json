@@ -1,0 +1,38 @@
+{
+ "record_source": "DirectFull.csv",
+ "record_sha256": "ec11510718a26079db9abaa78474087aad8dcb617ed13233c95dd87c7ce6bd78",
+ "seconds": 34,
+ "integration_Hz": 4800,
+ "frames_Hz": 60,
+ "steps": 163200,
+ "source_samples": 163201,
+ "retained": 52819,
+ "original_frame_max_deviation": {
+  "E": 0.0,
+  "O": 0.0,
+  "pinO": 0.0,
+  "landing": 0.0,
+  "armE": 0.0,
+  "armO": 0.0,
+  "slideE": 0.0,
+  "slideO": 0.0,
+  "pushE": 0.0,
+  "pushO": 0.0,
+  "lockE": 0.0,
+  "lockO": 0.0
+ },
+ "between_knots_vs_full": {
+  "E": 1.0254845017598768e-07,
+  "O": 3.171159751458319e-08,
+  "pinO": 4.8614087866383215e-08,
+  "landing": 1.8184552914579655e-06,
+  "armE": 6.675215935558754e-15,
+  "armO": 1.9997892231060632e-14,
+  "slideE": 3.082817168498705e-17,
+  "slideO": 7.047314121155779e-17,
+  "pushE": 6.305515013896683e-15,
+  "pushO": 6.304991168709864e-15,
+  "lockE": 6.847601045217837e-15,
+  "lockO": 6.847601045217837e-15
+ }
+}

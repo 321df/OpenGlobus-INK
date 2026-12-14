@@ -1,0 +1,11 @@
+{
+  "sha256": "3c36d394ff5e22e297ae4024a6b2ac591ae1b789614d631415ad5f0e627b8512",
+  "master": "a9b49752b6ecd2a1ea5c58e97198a97074ce19f1399bdd8cee43b710deb6b101",
+  "trace": "4aaa7bb1e3f97255d70f4a812c962009f6f350bc561402de1161c9a3e880a92b",
+  "n": 4759,
+  "poses": 17,
+  "max_mm": 0,
+  "max_basis": 0,
+  "worst": [],
+  "invalid": []
+}

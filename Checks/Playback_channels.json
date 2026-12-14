@@ -1,0 +1,248 @@
+[
+ [
+  "VIEW  •  Atlas  |  整机控制",
+  "[\"Travel_deg\"]",
+  -1,
+  2842
+ ],
+ [
+  "Σ  •  mechanics  |  rad",
+  "[\"G\"]",
+  -1,
+  2854
+ ],
+ [
+  "Σ  •  mechanics  |  rad",
+  "[\"North\"]",
+  -1,
+  2854
+ ],
+ [
+  "G.01 • Orbit ↻",
+  "rotation_euler",
+  2,
+  2854
+ ],
+ [
+  "G.R1 • surface relay ↻",
+  "rotation_euler",
+  2,
+  2854
+ ],
+ [
+  "G.R2 • surface relay ↻",
+  "rotation_euler",
+  2,
+  2854
+ ],
+ [
+  "G.R3 • surface relay ↻",
+  "rotation_euler",
+  2,
+  2854
+ ],
+ [
+  "G.P • polar ↻",
+  "rotation_euler",
+  2,
+  2780
+ ],
+ [
+  "Rotor ↻",
+  "rotation_euler",
+  2,
+  2866
+ ],
+ [
+  "LM1  ·  compound ↻",
+  "rotation_euler",
+  2,
+  2866
+ ],
+ [
+  "LM2  ·  worm shaft ↻",
+  "rotation_euler",
+  2,
+  2866
+ ],
+ [
+  "TR  ·  feedback shaft ↻",
+  "rotation_euler",
+  2,
+  2842
+ ],
+ [
+  "S  ·  钢色复合轮与取力小轮 ↻",
+  "rotation_euler",
+  2,
+  2858
+ ],
+ [
+  "K  ·  落点动力的两路分配轴，位置与级数为推定 ↻",
+  "rotation_euler",
+  2,
+  2848
+ ],
+ [
+  "L5  ·  换向惰轮 ↻",
+  "rotation_euler",
+  2,
+  2835
+ ],
+ [
+  "L7  ·  换向惰轮 ↻",
+  "rotation_euler",
+  2,
+  2872
+ ],
+ [
+  "J7  ·  换向惰轮 ↻",
+  "rotation_euler",
+  2,
+  2850
+ ],
+ [
+  "J8  ·  与 J5 共用定心销，转动互不约束 ↻",
+  "rotation_euler",
+  2,
+  2846
+ ],
+ [
+  "D05  ·  A end ↻",
+  "rotation_euler",
+  2,
+  2829
+ ],
+ [
+  "D05  ·  B end ↻",
+  "rotation_euler",
+  2,
+  2818
+ ],
+ [
+  "D05  ·  pinion -1 ↻",
+  "rotation_euler",
+  2,
+  2826
+ ],
+ [
+  "D05  ·  pinion 1 ↻",
+  "rotation_euler",
+  2,
+  2826
+ ],
+ [
+  "D07  ·  A end ↻",
+  "rotation_euler",
+  2,
+  2866
+ ],
+ [
+  "D07  ·  B end ↻",
+  "rotation_euler",
+  2,
+  2853
+ ],
+ [
+  "D07  ·  pinion -1 ↻",
+  "rotation_euler",
+  2,
+  2860
+ ],
+ [
+  "D07  ·  pinion 1 ↻",
+  "rotation_euler",
+  2,
+  2860
+ ],
+ [
+  "D08  ·  A end ↻",
+  "rotation_euler",
+  2,
+  2849
+ ],
+ [
+  "D08  ·  B end ↻",
+  "rotation_euler",
+  2,
+  2844
+ ],
+ [
+  "D08  ·  pinion -1 ↻",
+  "rotation_euler",
+  2,
+  2844
+ ],
+ [
+  "D08  ·  pinion 1 ↻",
+  "rotation_euler",
+  2,
+  2844
+ ],
+ [
+  "Travel arm ↻",
+  "rotation_euler",
+  2,
+  2838
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"Seconds\"]",
+  -1,
+  3841
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"Voltage_V\"]",
+  -1,
+  10
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"Amps\"]",
+  -1,
+  66
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"Motor_RPM\"]",
+  -1,
+  245
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"T_deg\"]",
+  -1,
+  2842
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"G_deg\"]",
+  -1,
+  2855
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"P_deg\"]",
+  -1,
+  2776
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"G_minus_T_deg\"]",
+  -1,
+  164
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"P_minus_T16_deg\"]",
+  -1,
+  2900
+ ],
+ [
+  "TEST  •  Landing 12 V  |  solved channels",
+  "[\"Supply_J\"]",
+  -1,
+  2866
+ ]
+]

@@ -1,0 +1,468 @@
+﻿组件,资料,等级,用途和限度,对象数
+10  •  ORBITAL CRADLE,"M04 M17 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,六孔中间轮，改变方向，传向径向轮。,1
+10  •  ORBITAL CRADLE,"M04 M17 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,六孔径向轮，转动输入球内。,1
+10  •  ORBITAL CRADLE,"M04 M17 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,接收同轴套输入，将转动传到中间轮。,1
+10  •  ORBITAL CRADLE,V1 08:57–09:12 | O05 | M17,H | 齿形与比例按运动关系选取,按照片重做轮腹，去除未经证实的五孔。保留36齿、轴孔、模数和中心距，原厂齿数未知。,2
+11A  •  POLAR   /   FINAL PAIR,M02 M04 M17 | H • rim-to-pole reduction unobserved,H | 齿形与比例按运动关系选取,将外套相对赤道框的转角反向减半。与 D9 等端轮线性平均相容。,2
+12  •  EARTH N,"M00 M04 O03 O24 | B/H • graticule, geographical setting and map redrawn from open relief data.",H | 功能等效或隐蔽装配,实体铝壳上的地形印刷面。零姿态十字线为 100° E，赤道。,1
+12  •  EARTH N,M00 M04 O05,B | 外形或装配按比例重建,金属半壳，印刷地图重绘。极轴驱动,1
+12  •  EARTH S,"M00 M04 O03 O24 | B/H • graticule, geographical setting and map redrawn from open relief data.",H | 功能等效或隐蔽装配,实体铝壳上的地形印刷面。零姿态十字线为 100° E，赤道。,1
+12  •  EARTH S,M00 M04 O05,B | 外形或装配按比例重建,金属半壳，印刷地图重绘。极轴驱动,1
+12A  •  GORES   /   PAPER,M00 M04 O05 | B,B | 比例重建,独立纸瓣外层、内侧铝半壳及十二条窄接缝。纬度映射沿用原贴图。,24
+13  •  EQUATOR  |  DATUM,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,赤道框、径向轴承导轨与极轴座安装耳，随公转框运动。,62
+14  •  RADIAL  |  BEARING BLOCKS,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,径向轴的三座支承，油槽轴套置于贯通的镗孔。,24
+15  •  POLAR  |  FIXED SUPPORTS,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,双侧三臂支承、带肩隔柱及可拆含油轴套。,53
+16  •  POLAR  |  ROTOR,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,极轴、止推垫及球瓣背面的随动支承件。,67
+17  •  INPUT  |  RADIAL,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,径向小轴、轴向定位及外侧传动轮的安装衬套。,6
+18  •  TRUNNIONS  |  CROWN RELAY,M04 M17 | H • inferred fit,H | 功能等效或隐蔽装配,外轮弧架与同轴输入。参照实物外形，紧固方式和尺寸为推定。,64
+18  •  TRUNNIONS  |  CROWN RELAY,M04 M17 | H • inferred fit / M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 横销固定为工作假设,外轮弧架与同轴输入。参照实物外形，紧固方式和尺寸为推定。，与双凸轮轮毂合钻。,2
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,以阶梯销支承中间轮，外端车槽定位卡片。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,卡片下方的止推垫片。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,外露开口挡片。开口轮廓及沟槽宽度由照片估计。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,套筒环槽中的深色标线，深度为推定。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,带横孔的夹紧环，真实固定方式未知。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,日周传动的空心轴，黄铜外鼓与水平实心轴同心。,1
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17,B | photo-constrained dimensions,紧固环的径向开槽螺钉组件。,6
+19  •  FILM STUDY   /   GLOBE,V1 08:57–09:12 | O05 | M17 / M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 横销固定为工作假设,轴颈包套，随水平内轴旋转。，与双凸轮轮毂合钻。,1
+19  •  FILM STUDY   /   GLOBE,V1 09:12 | O05 | M17 | B,B | photo-constrained dimensions,球面轴座两侧展宽，对原弧架螺钉沉孔避让。外形可见，内腔及固定方式为推定。,2
+20  •  FASCIA,M00 M07 O06 E08,B | 外形或装配按比例重建,前面板、标记及操纵件。按照片比例定位,18
+20  •  FASCIA,M00 M07 O06 E08 / M00 M11 E02 | H 背面盲孔及压杆固定推定 / O06 H,B | M00、O24 圆角耳、窗孔和紧固件布局。H | 内壁尺寸及加工。,前面板、标记及操纵件。按照片比例定位，K2、K6 背面盲孔推定，K3 叉座盲孔 H,1
+22  •  CONTROLS,M00 M07 O06 E08,B | 外形或装配按比例重建,滚花旋钮及模式选择，除手动校正轴外为设定状态,58
+22  •  CONTROLS,"M00 O06 | B/H • profile, knurl and engraved witness",B | 直纹与端面轮廓。H | 纹数与倒角。,周期内芯防滑滚花，54 条为推定。,1
+22  •  CONTROLS,O06 M00,B | 前端细长、后缘圆钝。H | 脱模斜度、截面与键合方式。,三位选择手柄。齿轮脱开后换挡。,1
+23  •  REAR COVER,E15 M01,B | 外形或装配按比例重建,锤纹铝罩、后侧高差、连接器让位。背面沿 −Z 退出,1
+24L  •  PRESET   /   LIMITS,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",B | 可见圆盘与凹心。H | 背槽深度、夹紧方式,摆臂端带通线槽的压盘。槽底留线束弯曲空间。照片能辨出沉孔和两侧凸缘。,1
+24L  •  PRESET   /   LIMITS,E09 | V3 02:48–02:58 | Shirriff 2023-01 §Landing,H | 功能等效或隐蔽装配,预设蜗杆、限位开关及同轴摆臂。装配尺寸按照片比例估算。,1
+25L  •  МЕСТО ПОСАДКИ,"V3 07:51, 08:01 | E • lamp circuit",B | 外形或装配按比例重建,落点提示窗。外部供电、触点与档位条件以逻辑量表示。,2
+26  •  LANDING  /  MOTOR SHELL,"M13 O01 O16 | B/H • turned body, mark and retaining strap",B | 部分喷印描摹,M13 可辨的 02-1235 字段。未补写遮住的前缀，也未据此指定电机型号。,1
+26  •  LANDING  /  MOTOR SHELL,"M13 O16 O24 | B/H • proportioned ports, bosses and reverse features",B | 重建观察面，非原厂孔距,两个观察孔和一道长槽。左孔斜向见动力蜗杆，孔心偏离蜗杆轴。,1
+26  •  LANDING  /  MOTOR SHELL,"M13 O24 O01 O16 | B silhouette and seams; H • axes, depths and threaded retention",B | 外形。U | 内部,上段外圆直径 21.12，下段 18.24 模型毫米。侧面出线孔、浅铣槽和端盖由多视图定位。未见机内电枢及绕组，保留封闭包络。,1
+26  •  LANDING  /  MOTOR SHELL,"M13 O24 O01 O16 | B silhouette and seams; H • axes, depths and threaded retention",H | 可见外形约束的结构,抱箍两端贯通孔与背板支座同心。开缝 0.444，内径 18.362 模型毫米，未计算预紧变形。,2
+26  •  LANDING  /  MOTOR SHELL,M13 | B 橙色端部；H 压边、螺钉和内部型面,B | 橙色端面，H | 夹持唇、绝缘性质及用途,橙色护帽包住夹箍螺钉外圆。,1
+26  •  LANDING  /  MOTOR SHELL,"M13 | morphology documented, placement inferred","B | M13 visible form, dimensions inferred",M13 分体固定带、开槽紧固件与橙色端头。背半环、紧固尺寸与孔径按包络推定。,3
+26  •  LANDING  /  MOTOR SHELL,"M13 | morphology documented, placement inferred","B | M13 visible form, dimensions inferred",M13 可见端盖、外圆台阶和底部双接缝。包络按原轴系拟合，电枢与内部线圈未知。,5
+26  •  LANDING  /  MOTOR SHELL,"M13 | morphology documented, placement inferred","B | M13 visible form, dimensions inferred",M13 红褐色端子板，两路浅色引线及绑扎。端子连接顺序、走线深度和背面装配为推定，不表示原机电路。,7
+26  •  LANDING  /  MOTOR SHELL,"M13 | morphology documented, placement inferred","B | M13 visible form, dimensions inferred",M13 银色前梁、两圆窗、长圆槽和上沿两枚螺钉。窗口尺寸和背部桥接是按现有轴系避让的推定。,7
+26  •  LANDING  /  MOTOR SHELL,O01 E09 O16 O24 M13 | B • two cores at side gland; H • connections and standoffs,B | 位置，H | 孔径及接线,电机后侧接线片。两个眼孔穿透板厚，接线端由双线回弯接至侧端子。,1
+30  •  POSITION REGISTERS,M00 M07 O16 O24,B | 文字与正面刻度按实照重新排印，刻度终点和膜厚推定。,纬度，两色半圆，2° 小格。正面读数，背面按 O24 留白。,1
+30  •  POSITION REGISTERS,M00 M07 O16 O24,B | 文字与正面刻度按实照重新排印，刻度终点和膜厚推定。,经度 0–360°。2° 小格，20° 数字。,1
+30  •  POSITION REGISTERS,M07 M14 M16 M21 O24,B | 外形或装配按比例重建,地平纬度、修正经度与明暗相位。凸轮输出按信号等效,36
+30  •  POSITION REGISTERS,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",B | 轮缘，H | 铆接数和端部座,经度刻度带的轮缘。孔位由 12 个等分铆钉确定，配合端面齿圈转动。,1
+30  •  POSITION REGISTERS,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",H | 孔耳和卡入方式,卡簧入槽，跟随经度盘轴旋转。,2
+30  •  POSITION REGISTERS,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",H | 轴肩与止推槽,经度盘钢轴。两端台肩及卡簧槽以轴套端面为基准。,1
+31  •  COUNTERS,M07 O06 E05 E08,B | M00 O06 文字、配色和字面比例。H | 按滚筒节距展开重绘，非原厂字模。,数字鼓轮共用支架，位数进位与周期两色刻度为展示设定,11
+31  •  COUNTERS,M07 O06 E05 E08,B | 外形或装配按比例重建,数字鼓轮共用支架，位数进位与周期两色刻度为展示设定,63
+31  •  COUNTERS,M07 O06 E05 E08,H | 共轴解释及刚性传扭件，未见内部,数字鼓轮共用支架，位数进位与周期两色刻度为展示设定,2
+41  •  SOLENOID RATCHETS,M08 M19 E05 E06,H | 功能等效或隐蔽装配,脉冲执行器与棘轮。地球棘轮按60齿，轨道齿数等效。双爪由独立运动曲线驱动,83
+41  •  SOLENOID RATCHETS,M08 M19 E05 E06,H | 齿形与比例按运动关系选取,脉冲执行器与棘轮。地球棘轮按60齿，轨道齿数等效。双爪由独立运动曲线驱动,2
+41  •  SOLENOID RATCHETS,M08 M19 E05 E06 / E06 M19 | H 背面柱座、紧固尺寸、限程位置推定,H | 桥架安装孔推定,脉冲执行器与棘轮。地球棘轮按60齿，轨道齿数等效。双爪由独立运动曲线驱动，新增止退桥架安装孔 H,1
+41  •  SOLENOID RATCHETS,M08 M19 E05 E06 / M08 E06 | H 轨道通道类推，内侧连接推定,H | 桥架安装孔推定,脉冲执行器与棘轮。地球棘轮按60齿，轨道齿数等效。双爪由独立运动曲线驱动，新增止退桥架安装孔 H,1
+41  •  SOLENOID RATCHETS,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 1 级。每 296 秒一转，74 齿。,1
+41  •  SOLENOID RATCHETS,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 1 级。每 60 秒一转，15 齿。,1
+41  •  SOLENOID RATCHETS,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 2 级。每 1813 秒一转，98 齿。,1
+41  •  SOLENOID RATCHETS,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 2 级。每 296 秒一转，16 齿。,1
+50  •  BEARER,O24 M01 M20 M23,B | 外形或装配按比例重建,承力框、横拉杆与装配定位。开孔推定,29
+50  •  BEARER,O24 M01 M20 M23,H | 沉孔按卡簧配合包络,西侧支轴止盖，内侧开环形沉孔容纳卡簧。,1
+50  •  BEARER,O24 M01 M20 M23 / M16 M21 M23 O16 | H 凸轮、齿条、弹簧导座功能及位置推定 / M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 功能等效或隐蔽装配,承力框、横拉杆与装配定位。开孔推定，纬度弹簧座孔 H，共轭凸轮固定枢轴孔 H,1
+50  •  BEARER,O24 M01 M20 M23 / O16 M14 M20 | H 西端框角座及交叉孔推定,H | 功能等效或隐蔽装配,承力框、横拉杆与装配定位。开孔推定，新增小角座孔 H,3
+50  •  FRAME   /   LOWER RAIL,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern / O16 M14 M20 | H 西端框角座及交叉孔推定",H | 功能等效,底横档为明暗盘让位，沿母件保留固定点。，新增小角座孔 H,1
+53  •  END PLATES,M14 O24 E16,B | 外形或装配按比例重建,薄板表架与焊片，桥形开口按装配避让,19
+53  •  END PLATES,O16 M14 E04 | H • hidden end brackets; B • unobstructed loom,H | 折耳和夹持方式,接线板端部承托。E04 右端可见固定眼，支架形状按空隙推定。,1
+53  •  END PLATES,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",H | 末端耳,经度轮东侧后折耳。O24 无贯穿标尺的横杆。,1
+60  •  INDEXER Earth,M19 M08 • H,H | 功能等效或隐蔽装配,功能等效分度器。电磁衔铁带槽、滚销与同轴摆臂，推爪及止回爪各一。几何与原机的差异见说明。,28
+60  •  INDEXER Earth,M19 M08 • H / E06 M19 | H 背面柱座、紧固尺寸、限程位置推定,H | 桥架安装孔推定,功能等效分度器。电磁衔铁带槽、滚销与同轴摆臂，推爪及止回爪各一。几何与原机的差异见说明。，新增止退桥架安装孔 H,1
+60  •  INDEXER Earth,"M19, E06 | 60T & red wheel, H • faces",A | 日转轮 60 齿。B/H | 轮廓与装配,日转电磁铁 60 齿棘轮。四个圆角扇形窗口，外圈保留推爪和止回爪的工作齿面。,1
+60  •  INDEXER Orbit,M19 M08 • H,H | 功能等效或隐蔽装配,功能等效分度器。电磁衔铁带槽、滚销与同轴摆臂，推爪及止回爪各一。几何与原机的差异见说明。,28
+60  •  INDEXER Orbit,M19 M08 • H,H | 齿形与比例按运动关系选取,功能等效分度器。电磁衔铁带槽、滚销与同轴摆臂，推爪及止回爪各一。几何与原机的差异见说明。,1
+60  •  INDEXER Orbit,M19 M08 • H / M08 E06 | H 轨道通道类推，内侧连接推定,H | 桥架安装孔推定,功能等效分度器。电磁衔铁带槽、滚销与同轴摆臂，推爪及止回爪各一。几何与原机的差异见说明。，新增止退桥架安装孔 H,1
+63  •  DAILY REDUCTION,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 3 级。每 10878 秒一转，120 齿。,1
+63  •  DAILY REDUCTION,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 3 级。每 1813 秒一转，20 齿。,1
+63  •  DAILY REDUCTION,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 4 级。每 10878 秒一转，21 齿。,1
+63  •  DAILY REDUCTION,"M19 E06 RU5 | ИНК • 51°46′, 23h35m52s | family setting, individual serial unknown",H | 齿形与比例按运动关系选取,日转第 4 级。每 84952 秒一转，164 齿。,1
+63  •  DAILY REDUCTION,M19 M08 | H 日轴跨接及止动板隐藏侧无直接视图,H | 跨接轮廓、支柱及紧固件据轴线避让,从日周输出轴的两片轴承板向脉冲侧板传力。避让日轮、进给轮及相邻中继。,2
+63  •  DAILY REDUCTION,M19 • H,H | 功能等效或隐蔽装配,半小时轴到一天的折返减速示例。实物后段缺齿数，按 6×8 构造。,23
+70  •  DECIMAL CARRY 1,M07 M02 • H • US1175210A,H | 功能等效或隐蔽装配,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,18
+70  •  DECIMAL CARRY 1,M07 M02 • H • US1175210A,H | 齿形与比例按运动关系选取,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,4
+71  •  DECIMAL CARRY 2,M07 M02 • H • US1175210A,H | 功能等效或隐蔽装配,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,18
+71  •  DECIMAL CARRY 2,M07 M02 • H • US1175210A,H | 齿形与比例按运动关系选取,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,4
+72  •  DECIMAL CARRY 3,M07 M02 • H • US1175210A,H | 功能等效或隐蔽装配,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,18
+72  •  DECIMAL CARRY 3,M07 M02 • H • US1175210A,H | 齿形与比例按运动关系选取,双齿扇段、锁止盘、间歇双联轮及高位齿圈。机械里程表类比推定。,4
+72A  •  LANDING   /   REGISTER,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 18∶48 为匹配预设角个位读数而选取,落点角设定支路。圆锥齿轮副接预设长轴，空心轴带动角度个位。,2
+72A  •  LANDING   /   REGISTER,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 共轴解释及刚性传扭件，未见内部,落点角设定支路。圆锥齿轮副接预设长轴，空心轴带动角度个位。,1
+72A  •  LANDING   /   REGISTER,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 功能等效,落点角设定支路。圆锥齿轮副接预设长轴，空心轴带动角度个位。,5
+72B  •  LANDING   /   CARRY,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 功能等效,角度滚筒内的进位片、传递轮、九缺口锁止轮和高位齿圈。,36
+72B  •  LANDING   /   CARRY,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 齿形与比例按运动关系选取,角度滚筒内的进位片、传递轮、九缺口锁止轮和高位齿圈。,8
+72C  •  LANDING   /   FIT,"M00 M20 E08 E09 | H • bevel pickoff, two 18-tooth carry pinions",H | 共轴解释及刚性传扭件，未见内部,手调预设取数套轴与角度个位数筒端面相接，轴向销定位。,2
+73  •  SETTING SPINDLES,O06 M07 M09 E08 · H,H | 功能等效或隐蔽装配,周期选位翼和同轴微调钮分别驱动。百分位直连量为教学设定。,6
+75  •  RETURN STOPS,E09 M13 · H,H | 功能等效或隐蔽装配,同轴摆臂及固定、可调行程开关。位置受空间约束，外形参照拆解图，机构尺寸与倍率为推定。,23
+75  •  RETURN STOPS,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 共轴解释及刚性传扭件，未见内部,取力横轴带着摆臂转至两个止点。端部加高，支承两个球头挺杆的相切接触。,1
+75  •  RETURN STOPS,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 端部开口、轴向层次与铆孔。,可调限位座，通过压套与预设扇轮连接。,1
+75  •  RETURN STOPS,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 端部开口、轴向层次与铆孔。,跨在两根支柱上的固定限位座。,1
+75  •  RETURN STOPS,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 轴孔和支承位置依据装配，E09 有两端轴套和板边。,预设蜗杆与摆臂共用的固定角座。跨过背板，在固定开关两端增加柱座。,1
+75  •  RETURN STOPS,"E09 O01 O16 M20 | B • straight edge, single open bore and studs. H • 34 tip picks, two hidden teeth, Z96 equivalent pitch, single start",H | E09 与 O01 支持扇形轮。可辨 34 齿，加 2 个推定齿，整圆等效 96 齿,扇形蜗轮带动可调限位。实体 36 齿，其中实物照片上可辨 34 个齿尖，另两齿为推定。等效整圆 96 齿。,1
+75  •  RETURN STOPS,"E09 O01 O16 M20 | B • straight edge, single open bore and studs. H • 34 tip picks, two hidden teeth, Z96 equivalent pitch, single start",H | 单头及模数,落点角预设单头蜗杆。按 E09 中可见螺旋数重建，动力蜗杆另设。,1
+75  •  RETURN STOPS,E09 | V3 02:48–02:58 | Shirriff 2023-01 §Landing,H | 功能等效或隐蔽装配,预设套轴。随角度开关转动，40 齿、单头与尺寸为等效值。,1
+75  •  RETURN STOPS,O16 | H,H | 共轴解释及刚性传扭件，未见内部,摆臂枢轴连插舌，一体车削，盲孔接端面压紧螺钉。,1
+75A  •  RETURN   /   ANGLE SET,"E09 O01 O16 M20 | B • straight edge, single open bore and studs. H • 34 tip picks, two hidden teeth, Z96 equivalent pitch, single start",H | 两点可辨，背面不可见。,穿过两铆点的衬条，保留背面两处铆接。只能证实正面的两点，背面衬条为推定。,1
+75A  •  RETURN   /   ANGLE SET,"E09 O01 O16 M20 | B • straight edge, single open bore and studs. H • 34 tip picks, two hidden teeth, Z96 equivalent pitch, single start",H | 共轴解释及刚性传扭件，未见内部,由手动轴向蜗轮单级减速。两端喇叭口、穿销、开关支座与取数锥轮均可单独选取。,2
+75A  •  RETURN   /   ANGLE SET,"E09 O01 O16 M20 | B • straight edge, single open bore and studs. H • 34 tip picks, two hidden teeth, Z96 equivalent pitch, single start",H | 功能等效,由手动轴向蜗轮单级减速。两端喇叭口、穿销、开关支座与取数锥轮均可单独选取。,8
+75B  •  RETURN   /   ARM AND BRACKET,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 六角头、孔深与固定方式,压盘中心锁帽。实物可见沉孔和银色中心，六角轮廓及孔深为推定。,1
+75B  •  RETURN   /   ARM AND BRACKET,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 功能等效,摆臂与止动。固定端断开返回驱动，可调端随预设扇轮转动。额定参数及原机开关内构未知。,17
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",B | ОCМП3 字样与比例。H | 8.5 mm 孔距借用 МП3-1 同类件，未认定二者相同。,МП3 一类单刀转换微动开关。建模只表现外壳、安装、焊片和球头动作。,2
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",B | 读字，非出厂鉴定。,E09、O01 固定开关顶面可见印记，末字符按数字 3 处理。,1
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 功能等效,固定开关。回到在轨位置时由摆臂触发。三片端子按同类封装推定，未还原内置簧片。,25
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 功能等效,预置开关。随预设轮变位，摆臂触及时指示落点。三片端子按同类封装推定，未还原内置簧片。,34
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 焊片形式和接线,开关背侧焊片。三位编号参照 E09，穿孔轮廓借鉴 MP3 图。未确定端子的电气次序。,6
+75C  •  RETURN   /   MICROSWITCHES,"E09 O01 O16 M20 MP3 | B • faces, two hole rows and pivot; H • contact travel, section and retainer",H | 理想球头、行程和挺杆直径,摆臂侧面与球头相切。全压程 0.94 mm，弹簧反力未标定。,2
+75D  •  RETURN   /   SERVICE LOOP,"E09 O01 O16 M20 | B • over-pivot loop and clips; H • conductors, terminal use, section and flex law",H | 不分配电路针号。,活动限位开关双线的第 1 芯，随预设摆转。通过护套内腔，固定侧接后部束线。,1
+75D  •  RETURN   /   SERVICE LOOP,"E09 O01 O16 M20 | B • over-pivot loop and clips; H • conductors, terminal use, section and flex law",H | 不分配电路针号。,活动限位开关双线的第 2 芯，随预设摆转。通过护套内腔，固定侧接后部束线。,1
+75D  •  RETURN   /   SERVICE LOOP,"E09 O01 O16 M20 | B • over-pivot loop and clips; H • conductors, terminal use, section and flex law",H | 两焊片作示意，公共端与常闭、常开未判读。,可动开关外壳上的短引线和焊接端，随预设轮一同调整。,2
+75D  •  RETURN   /   SERVICE LOOP,"E09 O01 O16 M20 | B • over-pivot loop and clips; H • conductors, terminal use, section and flex law",H | 功能等效,两端由簧片卡在螺钉下，预设端随轮转，随角度变化调整过轴的线弧。,18
+75D  •  RETURN   /   SERVICE LOOP,E09 O01 | B • visible sleeve,H | 弯曲半径由长度反解，未模拟内部摩擦及线材刚度。,跨过枢轴的柔性双芯套管。两侧卡紧时保持中心线弧长。,1
+80  •  MOTOR   /   REDUCTION,"M13 O24 M20 | H • ratio, bridge and couplings",H | 共轴解释及刚性传扭件，未见内部,落点电机至纵向动力蜗杆。传动比与相位为自洽重建。,1
+80  •  MOTOR   /   REDUCTION,"M13 O24 M20 | H • ratio, bridge and couplings",H | 功能等效,落点电机至纵向动力蜗杆。传动比与相位为自洽重建。,46
+80  •  MOTOR   /   REDUCTION,"M13 O24 M20 | H • ratio, bridge and couplings",H | 齿形与比例按运动关系选取,落点电机至纵向动力蜗杆。传动比与相位为自洽重建。,4
+80  •  MOTOR   /   REDUCTION,"M13 O24 | B head & collar. H screw engagement, material and phase.",H | 共轴解释及刚性传扭件，未见内部,M13 左下铜色台阶轮毂和侧向槽头。局部剖面按上下夹板间距和相邻轮廓推定。,1
+80P  •  MOTOR   /   DRIVE FIT,"M13 O24 | B head & collar. H screw engagement, material and phase.",B | 可见槽口，尺寸拟合,M13 左侧轮毂上的槽头。角相位按照片设置，随轮毂转动。,1
+80P  •  MOTOR   /   DRIVE FIT,"M13 O24 | B head & collar. H screw engagement, material and phase.",H | 连接方式未见,轮毂锁紧螺钉的内部装配解释。,2
+81  •  WORM   /   CROSS SHAFT,"M13 O24 M20 | H • ratio, bridge and couplings",H | 借用验证过的单头等效副,动力蜗杆。它和前面板设角蜗杆是两个不同的零件。,1
+81  •  WORM   /   CROSS SHAFT,"M13 O24 M20 | H • ratio, bridge and couplings",H | 共轴解释及刚性传扭件，未见内部,动力蜗轮，与横轴锁定。40 齿为等效取值。,1
+81  •  WORM   /   CROSS SHAFT,"M13 O24 M20 | H • ratio, bridge and couplings",H | 共轴解释及刚性传扭件，未见内部,独立动力蜗轮副、穿板铜色端轮与行程反馈轴。,2
+81  •  WORM   /   CROSS SHAFT,"M13 O24 M20 | H • ratio, bridge and couplings",H | 功能等效,独立动力蜗轮副、穿板铜色端轮与行程反馈轴。,3
+81  •  WORM   /   CROSS SHAFT,M13 O24 | H • machined package. See Checks/Rims.json.,H | 共轴解释及刚性传扭件，未见内部,穿板端齿轮、横轴与摆臂共轴，刚性通轴为推定,2
+81  •  WORM   /   CROSS SHAFT,M13 O24 | H • machined package. See Checks/Rims.json.,H | 功能等效,独立动力蜗轮副、穿板铜色端轮与行程反馈轴。,1
+81  •  WORM   /   CROSS SHAFT,M13 O24 | H • see Checks/Rims.json,H | M13 O24 | T ≈40 S ≈40，近似等径；小轮弧段短，20 齿为传动等效。,钢色复合轮与取力小轮,2
+81  •  WORM   /   CROSS SHAFT,O16 M13 O24 | H,H | 共轴解释及刚性传扭件，未见内部,整根阶梯轴。左端穿板轮从小端装入，右侧蜗轮从大端开口挡圈处装入。两处实切键座。,1
+81  •  WORM   /   CROSS SHAFT,O24 M13 | H,H | 功能等效,钢色复合轮与取力小轮,2
+81K  •  CROSS   /   DRIVE FITS (H),M13 O16 O24 M20 | H,H | 共轴解释及刚性传扭件，未见内部,左端铜轮与反馈轴共轴。键、销及连接套为本重建方案，不可视作已证实的实物结构。,4
+81K  •  CROSS   /   DRIVE FITS (H),M13 O16 O24 M20 | H,H | 功能等效,左端铜轮与反馈轴共轴。键、销及连接套为本重建方案，不可视作已证实的实物结构。,5
+81S  •  RETURN   /   STAND,"M13 O24 | H • visible dot, recessed web and the end cleat are interpretations",H | 功能等效,钢轮取力轴的内侧支座。由柱脚和压紧螺钉连接 P1。实物只见伸出轴及轮缘，隐藏端座按传力与装配约束推定。,16
+81T  •  RETURN   /   BOSS,"M13 O24 | H • visible dot, recessed web and the end cleat are interpretations",H | 圆斑不能证明紧钉,M13 轮毂的圆形标记。按紧钉建模，暂不作为主传力件。,1
+81U  •  RETURN   /   PLATE BORE,M13 O24 | H • annulus and inset; cross-section conditional,H | 与中心衬套同轴，可拆卸,穿板齿轮后方的支承座。实物仅见亮边，套座结构未知。,2
+82  •  SETTING   /   LONG ROD,M20 M01 E09 | B,B | 比例重建,预设调节轴，从前面板 K5 接入侧面蜗杆。,8
+83.01  •  D01   /   周期分钟合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D01 周期分钟合成。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.01  •  D01   /   周期分钟合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,周期分钟合成。正 X 端轮,2
+83.01  •  D01   /   周期分钟合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,周期分钟合成。负 X 端轮,2
+83.02  •  D02   /   周期小数合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D02 周期小数合成。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.02  •  D02   /   周期小数合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,周期小数合成。负 X 端轮,2
+83.03  •  D03   /   轨道脉冲汇合,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D03 轨道脉冲汇合。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.03  •  D03   /   轨道脉冲汇合,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道脉冲汇合。正 X 端轮,2
+83.03  •  D03   /   轨道脉冲汇合,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道脉冲汇合。行星架轮,2
+83.03  •  D03   /   轨道脉冲汇合,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道脉冲汇合。负 X 端轮,2
+83.04  •  D04   /   轨道校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D04 轨道校准。两端锥齿轮分别空套，行星架固定在中心轴。,17
+83.04  •  D04   /   轨道校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道校准。正 X 端轮,2
+83.04  •  D04   /   轨道校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道校准。行星架轮,2
+83.04  •  D04   /   轨道校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,轨道校准。负 X 端轮,2
+83.05  •  D05   /   落点进角,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D05 落点进角。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.05  •  D05   /   落点进角,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点进角。正 X 端轮,2
+83.05  •  D05   /   落点进角,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点进角。行星架轮,2
+83.05  •  D05   /   落点进角,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点进角。负 X 端轮,2
+83.06  •  D06   /   日转校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D06 日转校准。两端锥齿轮分别空套，行星架固定在中心轴。,17
+83.06  •  D06   /   日转校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,日转校准。正 X 端轮,2
+83.06  •  D06   /   日转校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,日转校准。行星架轮,2
+83.06  •  D06   /   日转校准,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,日转校准。负 X 端轮,2
+83.07  •  D07   /   落点日转补偿,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D07 落点日转补偿。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.07  •  D07   /   落点日转补偿,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点日转补偿。正 X 端轮,2
+83.07  •  D07   /   落点日转补偿,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点日转补偿。行星架轮,2
+83.07  •  D07   /   落点日转补偿,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,落点日转补偿。负 X 端轮,2
+83.08  •  D08   /   外套合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D08 外套合成。两端锥齿轮分别空套，行星架固定在中心轴。,16
+83.08  •  D08   /   外套合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,外套合成。正 X 端轮,2
+83.08  •  D08   /   外套合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,外套合成。行星架轮,2
+83.08  •  D08   /   外套合成,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,外套合成。负 X 端轮,2
+83.09  •  D09   /   经度线性项,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D09 经度线性项。两端锥齿轮分别空套，行星架固定在中心轴。,18
+83.09  •  D09   /   经度线性项,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度线性项。正 X 端轮,2
+83.09  •  D09   /   经度线性项,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度线性项。行星架轮,2
+83.09  •  D09   /   经度线性项,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度线性项。负 X 端轮,2
+83.10  •  D10   /   经度凸轮修正,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,D10 经度凸轮修正。两端锥齿轮分别空套，行星架固定在中心轴。,17
+83.10  •  D10   /   经度凸轮修正,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度凸轮修正。正 X 端轮,2
+83.10  •  D10   /   经度凸轮修正,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度凸轮修正。行星架轮,2
+83.10  •  D10   /   经度凸轮修正,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 按差速关系重建，内构与齿形推定,经度凸轮修正。负 X 端轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,与 J5 共用定心销，转动互不约束,4
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,与小数级同向输入,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,公转手调，输入伞轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,公转转接轴 1,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,公转转接轴 2,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,公转转接轴 3,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,分钟级传递,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,圈数第一级 40:60,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,圈数终传动与手调摩擦盘,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,圈数读出过桥轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,圈数输入伞轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,地球手调，输入伞轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,换向惰轮,19
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,日转末级空心轴,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,日转跨板回传,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,明暗盘升速第一轴,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,明暗盘升速第二轴,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,明暗盘换向惰轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,明暗盘换向输出,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,经度修正换向惰轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,经度修正齿条输入,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,经度指示盘换向输出,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,经度表升速主动轮,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,经度表换向中继,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,绕过 D7 端套,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,绕过 D8 托架,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,落点动力的两路分配轴，位置与级数为推定,8
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道一级 20:80,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道三级 20:48,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道二级 20:40,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道合成跨板回传,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道电位器复位轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道电位器输入传递,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道电位器输入轴,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,轨道电磁铁初级 20:50 输出,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 功能等效,钢色复合轮与取力小轮,6
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,与 J5 共用定心销，转动互不约束,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,与小数级同向输入,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,公转手调，输入伞轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,公转转接轴 1,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,公转转接轴 2,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,公转转接轴 3,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,分钟级传递,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,圈数第一级 40:60,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,圈数终传动与手调摩擦盘,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,圈数读出过桥轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,圈数输入伞轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,地球手调，输入伞轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,换向惰轮,7
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,日转末级空心轴,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,日转跨板回传,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,明暗盘升速第一轴,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,明暗盘升速第二轴,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,明暗盘换向惰轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,明暗盘换向输出,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,经度修正换向惰轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,经度修正齿条输入,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,经度指示盘换向输出,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,经度表升速主动轮,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,经度表换向中继,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,绕过 D7 端套,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,绕过 D8 托架,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,落点动力的两路分配轴，位置与级数为推定,3
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道一级 20:80,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道三级 20:48,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道二级 20:40,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道合成跨板回传,2
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道电位器复位轮,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道电位器输入传递,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道电位器输入轴,1
+84  •  INTERMEDIATE GEARS,"M02 M05 M17 M20 M23 | H • axes, stage ratios and supports",H | 齿形与比例按运动关系选取,轨道电磁铁初级 20:50 输出,1
+85  •  FRAMES   /   BEARINGS,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern",H | 功能等效,D1–D3 校正夹板,30
+85  •  FRAMES   /   BEARINGS,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern",H | 功能等效,D4–D10 计算夹板,169
+85  •  FRAMES   /   BEARINGS,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern",H | 功能等效,承力间隔柱与可拆螺钉。,58
+85  •  FRAMES   /   BEARINGS,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern / M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定",H | 功能等效,D1–D3 校正夹板，轨道侧板定位孔 H,1
+85  •  FRAMES   /   BEARINGS,"M01 M13 M20 M23 O01 O16 O24 | B/H • thicknesses, apertures and fastening pattern / M16 M21 M23 O16 | H 凸轮、齿条、弹簧导座功能及位置推定 / M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式",H | 功能等效,D4–D10 计算夹板，经度回位桥座孔 H，共轭凸轮固定枢轴孔 H,1
+85  •  FRAMES   /   BEARINGS,M13 M23 O24 | H • end fixings,B | M23、O24 孔心投影定位。深度按 M13 边缘、斜视和齿顶包络估算。,P0 到 P1 的定距支承。侧向小孔可见，用途及螺接方式未证实。,2
+85B  •  FRAME   /   RIGHT TIES,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners",H | 功能等效,盒形机架的立柱、角座和侧撑。立柱对照片确定，孔位和支承板按空间复建。,13
+85B  •  FRAME   /   RIGHT TIES,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners",H | 功能等效,立柱的下端折边和连接螺钉。,7
+85C  •  FRAME   /   PULSE CAGE,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners",H | 功能等效,棘轮与线圈的固定侧板，开窗露出棘爪。上、下两个脉冲机构以固定侧架支撑。,36
+85C  •  FRAME   /   PULSE CAGE,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners / E06 M19 | H 背面柱座、紧固尺寸、限程位置推定 + M19 M08 | H 日轴跨接及止动板隐藏侧无直接视图 / M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定",H | 桥架安装孔推定,棘轮与线圈的固定侧板，开窗露出棘爪。上、下两个脉冲机构以固定侧架支撑。，新增止退桥架安装孔 H，日轮桥座孔 H，至横承板的角座孔 H,1
+85C  •  FRAME   /   PULSE CAGE,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners / M08 E06 | H 轨道通道类推，内侧连接推定 / M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定",H | 桥架安装孔推定,棘轮与线圈的固定侧板，开窗露出棘爪。上、下两个脉冲机构以固定侧架支撑。，新增止退桥架安装孔 H，至 P3 的双孔 H,1
+85D  •  FRAME   /   REGISTER CLIPS,"O01 O16 O24 M01 M08 M13 M19 M20 | B/H • concealed lands, mounting pattern and fasteners",H | 功能等效,数字轮组横档与表板间的压板、套管和定位螺钉。,96
+85E  •  FRAME   /   RETURNS,"M01 M08 M19 M23 O01 O16 O24 | H • tabs, locating returns, pads and fasteners",H | 功能等效,边框后横梁左右搭接片与着陆指示灯座。支承关系按零件包络推定。,8
+85F  •  FRAME   /   CONNECTOR SUPPORTS,"O24 O16 E16 | B/H • insert, two lower seats",B | O16 E16 六角外形。H | 下端座和长度。,插座两颗沉头螺钉下方的螺纹立柱和垫座。对角支承由实照，后方座深按间隙配合。,1
+85F  •  FRAME   /   CONNECTOR SUPPORTS,"O24 O16 E16 | B/H • insert, two lower seats",H | 功能等效,插座两颗沉头螺钉下方的螺纹立柱和垫座。对角支承由实照，后方座深按间隙配合。,6
+85F  •  FRAME   /   YOKE CLIPS,"M01 M08 M19 M23 O01 O16 O24 | H • tabs, locating returns, pads and fasteners",H | 功能等效,线圈骨架的两个压片和跨接到磁轭的支脚。轮廓和位置推定。,24
+85J  •  FRAME   /   TRANSVERSE DECKS,"M20 O01 O16 M01 | B • two deck edges, stay positions and 18; H • profile inside, section and hardware",A | 18 可见，字体比例推定,O01 与 O16 插座支柱旁的 18。字符可辨，含义不明。,1
+85J  •  FRAME   /   TRANSVERSE DECKS,"M20 O01 O16 M01 | B • two deck edges, stay positions and 18; H • profile inside, section and hardware",B | 绑线位置，H | 穿线方式。,主束绕到承板前面。O01 可见三处绑扎。穿孔位置、线径及走向推定。,6
+85J  •  FRAME   /   TRANSVERSE DECKS,"M20 O01 O16 M01 | B • two deck edges, stay positions and 18; H • profile inside, section and hardware",H | 功能等效,右侧计数架与下层承板。M20、O01、O16 定外缘，托座、孔型与柱接头按装配留空。无原始尺寸。,49
+85J  •  FRAME   /   TRANSVERSE DECKS,"M20 O01 O16 M01 | B • two deck edges, stay positions and 18; H • profile inside, section and hardware / M02 M08 M09 M11 | H K3 与圈数支架定位由原轴距及孔位推定",B | 两层板及柱距次序。H | 为重建的轮系调整过深度和内开口,M20 侧边确定两层板的前后次序。前承板避开字轮和选档桥，后板留足三个滚子的全行程。，K3 全行程选轮开口 r=7.282 mm 及圈数支架孔 H,1
+85J  •  FRAME   /   TRANSVERSE DECKS,"M20 O01 O16 M01 | B • two deck edges, stay positions and 18; H • profile inside, section and hardware / M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定",B | 两层板及柱距次序。H | 为重建的轮系调整过深度和内开口,M20 侧边确定两层板的前后次序。前承板避开字轮和选档桥，后板留足三个滚子的全行程。，地球侧板角座孔 H,1
+85K  •  FRAME   /   LONGITUDE SUPPORT,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",B | 开口上沿，H | 托座和轮廓,经度盘下的横托。O24 可见上缘。两端支架和中部承窝依据侧壁与轴端间隙重建。,1
+85K  •  FRAME   /   LONGITUDE SUPPORT,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",H | 功能等效,经度轮内侧横托。可见板边和两端支点，腹板及螺接按与球面和锥轮的间隙推定。,18
+85K  •  Pulse support / orbital,M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定,H | 功能等效,轨道棘轮支架在 P3 板上以两支短柱定位。反力由刚性侧板承担，不经线束或工作齿轮。,8
+85L  •  Pulse support / diurnal,M08 M19 M20 E06 | H 两处机架搭接及孔位均由当前通道几何推定,H | 功能等效,日轮侧板以两个折角座连接横承板。双孔铝梁、圈数支架及地球通道传动独立。,14
+85M  •  Cassette seats,O16 M14 M20 | H 西端框角座及交叉孔推定,H | 功能等效,通过两正交孔把边梁定位到明暗盘或经度盘一侧的横档，随边框整体拆下。,14
+86  •  SUPPORTS   /   LANDING,M13 O24 O01 M20 | B/H • concealed clamps and fasteners,H | 功能等效,双孔梁翻边、铝座、行程侧板及电机抱箍支座。支架背面为包络推定。,37
+86A  •  SUPPORTS   /   M13,"M13 O16 O24 | B/H • proportioned ports, bosses and reverse features",H | 功能等效,双窗梁、支架翻边和电机左侧的拉片。支点按背照调位，附着方式为推定。,1
+86A  •  SUPPORTS   /   M13,"M13 O16 O24 | B/H • proportioned ports, bosses and reverse features",H | 锁漆解释,两只梁螺钉根部的红色痕迹。是否为防松漆尚不确定。,2
+86B  •  SUPPORTS   /   CLAMP,"M13 O01 O16 | B/H • turned body, mark and retaining strap",H | 功能等效,电机分体抱箍，经带孔拉片连接侧框。螺纹、垫圈和支座背面按装配关系推定。,13
+86C  •  SUPPORTS   /   CLEAT,"M13 | B visible threaded tip, H fastener form",H | 支承垫圈,支耳外端座圈。不可据此识别实际螺纹制式。,1
+86C  •  SUPPORTS   /   CLEAT,M13 | H • post behind slot; shape of return and fixing are conjectural,H | 功能等效,梁与上轴承板之间的垂直紧固件。长槽内可见台阶状凸起，螺纹与藏在梁后的连接脚推定。,1
+86C  •  SUPPORTS   /   STUD,"M13 | B visible threaded tip, H fastener form",B | 平边，六角为推定,M13 的狭长窗内可见有平边的铜色紧固体。六角轮廓按照片推定。,1
+86C  •  SUPPORTS   /   STUD,"M13 | B visible threaded tip, H fastener form",B | 露端，H | 牙形规格,M13 双孔梁中央狭槽可见的外露螺纹。规格按突出长度和支耳孔径推定。,1
+86D  •  MOTOR   /   SHELL,"M13 O24 O01 O16 | B silhouette and seams; H • axes, depths and threaded retention",B | 轮廓，H | 紧固件,上法兰外缘的偏心凸耳。O24 可见下侧圆形痕迹，孔深和固定件为几何推定。,1
+86D  •  MOTOR   /   SHELL,"M13 O24 O01 O16 | B silhouette and seams; H • axes, depths and threaded retention",H | 功能等效,落点电机外筒和可拆端盖。尾盖上可见三处固定点，螺纹、密封垫及背面的止口推定。,20
+86E  •  MOTOR   /   RETAINER,"M13 O24 O01 O16 | B silhouette and seams; H • axes, depths and threaded retention",H | 功能等效,两片分体抱箍及安装端。螺栓与夹板孔贯通，支承脚落在背板的凸台上。,2
+86F  •  MOTOR   /   TERMINAL,O01 E09 O16 O24 M13 | B • two cores at side gland; H • connections and standoffs,B | 外部回弯，H | 接点,电机侧面双线，穿过护套进入接线板。端接位置为推定，不代表原机线序或极性。,2
+86F  •  MOTOR   /   TERMINAL,O01 E09 O16 O24 M13 | B • two cores at side gland; H • connections and standoffs,H | 功能等效,侧面出线护套与四眼小接线板。两根线共用一个护套。接线关系、线长及背面垫圈按空间复原，未复刻原机电路。,33
+87  •  ORBIT   /   TRIM,M00 M02 | H 双调节轴支架定位推定,H | 隐藏固定推定,双调节轴的止推板定位于面板背面两短柱。纵向拆开前视为已松开螺钉。,1
+87  •  ORBIT   /   TRIM,M20 M00 M02 | H,H | 功能等效,同心校准旋钮及两套独立直齿、锥齿转向输入。,19
+87  •  ORBIT   /   TRIM,M20 M00 M02 | H,H | 齿形与比例按运动关系选取,同心校准旋钮及两套独立直齿、锥齿转向输入。,8
+87F  •  CALIBRATION   /   HANDWHEELS,M00,B | 可见 ОР。H | 后四个字母被遮挡，按另一侧推定。,手轮下半圈字样，后四字母按对侧重复推定。,6
+87F  •  CALIBRATION   /   HANDWHEELS,M00 N21,B | 白色符号按实照转角描记。N21 图 5.1 内旋钮写 Э，对应赤道。图中外钮与这台样机不同。,中央弧形标记，按 M00 可见轮廓重绘。,1
+88  •  FEEDBACK   /   TRACK,M23 E13 M02 | H,H | 功能等效,轨道角电位器。输入来自 D5。内部集电环、滑触臂和绕线为功能推定。,39
+89  •  DISPLAYS   /   FOLLOWERS,M16 M21 M23 | H,H | 功能等效,纬度读数，按滚动包络拟合。,8
+89  •  DISPLAYS   /   FOLLOWERS,M16 M21 M23 | H,H | 功能等效,经度非线性修正，按滚动包络拟合。,8
+89  •  DISPLAYS   /   FOLLOWERS,M16 M21 M23 | H,H | 齿形与比例按运动关系选取,纬度读数，按滚动包络拟合。,1
+89  •  DISPLAYS   /   FOLLOWERS,M16 M21 M23 | H,H | 齿形与比例按运动关系选取,经度非线性修正，按滚动包络拟合。,1
+89B  •  INDICATOR   /   RING DRIVES,M02 M14 M23 O24 | H,H | 功能等效,端面齿圈、转向轴和末级表盘传动。安装方式、齿数为推定。,50
+89B  •  INDICATOR   /   RING DRIVES,M02 M14 M23 O24 | H,H | 齿形与比例按运动关系选取,端面齿圈、转向轴和末级表盘传动。安装方式、齿数为推定。,8
+89G  •  Latitude return saddle,M16 M21 M23 O16 | H 凸轮、齿条、弹簧导座功能及位置推定,H | 功能等效,支承凸轮从动齿条的回位弹簧，导杆可在青铜衬套中沿 Z 滑动。,7
+89H  •  Longitude return saddle,M16 M21 M23 O16 | H 凸轮、齿条、弹簧导座功能及位置推定,H | 功能等效,支承凸轮从动齿条的回位弹簧，导杆可在青铜衬套中沿 Z 滑动。,7
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 功能等效,公转轴上的一对共轭凸轮，按两滚轮实际摆动轨迹求等距包络。弧槽供相位校准。,5
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 双凸轮据 O09 M16 M21，轮廓及尺寸由运动反算,主轮片经摆杆、导销与横槽驱动齿条。轮廓由运动反算，非原件扫描。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 双凸轮据 O09 M16 M21，轮廓及尺寸由运动反算,回程轮片控制对置夹爪。轮廓由运动反算，非原件扫描。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 字样取自对应照片，位置重建,参照实物可见小字。位置为推定，不解释含义。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式 / M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 横销固定为工作假设,公转轴上的一对共轭凸轮，按两滚轮实际摆动轨迹求等距包络。弧槽供相位校准。，与双凸轮轮毂合钻。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 可拆横销，未作配合与强度校核,横向圆柱销穿入轮毂和公转轴。经度侧还穿过中间套。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 止推与拆装方案推定,叉形扳手槽。压紧套环作轴向定位，内螺纹按名义包络处理。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 止推尺寸推定,回程凸轮与轴肩间的止推垫。,1
+89J  •  Conjugate cams  /  LAT,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 装配间隙推定,内套贴靠轴肩，维持轴向位置。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 功能等效,公转轴上的一对共轭凸轮，按两滚轮实际摆动轨迹求等距包络。弧槽供相位校准。,5
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 双凸轮据 O09 M16 M21，轮廓及尺寸由运动反算,主轮片经摆杆、导销与横槽驱动齿条。轮廓由运动反算，非原件扫描。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 双凸轮据 O09 M16 M21，轮廓及尺寸由运动反算,回程轮片控制对置夹爪。轮廓由运动反算，非原件扫描。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式,H | 字样取自对应照片，位置重建,参照实物可见小字。位置为推定，不解释含义。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | A 双凸轮与夹爪原理；H 型线、孔型、定相方式 / M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 横销固定为工作假设,公转轴上的一对共轭凸轮，按两滚轮实际摆动轨迹求等距包络。弧槽供相位校准。，与双凸轮轮毂合钻。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 可拆横销，未作配合与强度校核,横向圆柱销穿入轮毂和公转轴。经度侧还穿过中间套。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 止推与拆装方案推定,叉形扳手槽。压紧套环作轴向定位，内螺纹按名义包络处理。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 止推尺寸推定,回程凸轮与轴肩间的止推垫。,1
+89J  •  Conjugate cams  /  LON,M16 M21 O09 M23 | H 同轴定位、横向销、止推套和螺母未由照片确定,H | 装配间隙推定,内套贴靠轴肩，维持轴向位置。,1
+89K  •  Pincers  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 功能等效,同轴分置的双摆臂各由一片凸轮约束，之间装拉簧。主臂销在横槽内移动，转为齿条直移。,21
+89K  •  Pincers  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 双臂与拉簧可见，未测预紧力,两摆臂间的预紧拉簧。名义夹角不变，按恒定伸长建模，不代表实物刚度或张力。,1
+89K  •  Pincers  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 摆臂轮廓和轴距推定,主夹爪，销端带动直槽，夹爪不随凸轮自转。,1
+89K  •  Pincers  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 摆臂轮廓和轴距推定,独立回程夹爪，维持两侧跟随。,1
+89K  •  Pincers  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 滚轮倒角、直径及纯滚动条件,同轴滚轮，按凸轮本体坐标系中滚子中心轨迹的有符号切向速度积分。,2
+89K  •  Pincers  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 功能等效,同轴分置的双摆臂各由一片凸轮约束，之间装拉簧。主臂销在横槽内移动，转为齿条直移。,22
+89K  •  Pincers  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 双臂与拉簧可见，未测预紧力,两摆臂间的预紧拉簧。名义夹角不变，按恒定伸长建模，不代表实物刚度或张力。,1
+89K  •  Pincers  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 摆臂轮廓和轴距推定,主夹爪，销端带动直槽，夹爪不随凸轮自转。,1
+89K  •  Pincers  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 摆臂轮廓和轴距推定,独立回程夹爪，维持两侧跟随。,1
+89K  •  Pincers  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 滚轮倒角、直径及纯滚动条件,同轴滚轮，按凸轮本体坐标系中滚子中心轨迹的有符号切向速度积分。,2
+89L  •  Slotted follower  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 功能等效,同轴分置的双摆臂各由一片凸轮约束，之间装拉簧。主臂销在横槽内移动，转为齿条直移。,3
+89L  •  Slotted follower  /  LAT,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 轴向装配,横槽转换处销钉尾帽。,1
+89L  •  Slotted follower  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 功能等效,同轴分置的双摆臂各由一片凸轮约束，之间装拉簧。主臂销在横槽内移动，转为齿条直移。,3
+89L  •  Slotted follower  /  LON,M16 M21 M23 O09 | A 双片与拉簧夹爪；H 摆杆长度、滚子、导槽与固定方式,H | 轴向装配,横槽转换处销钉尾帽。,1
+90  •  PERIOD   /   SPIRAL,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,以滚子运动反求的螺旋锥。沿轴三组读出，按分位选择工作带。,10
+90.1  •  MICROMETER   /   MIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,三量程的第 1 路。丝杠调轴向位置，摇臂推动长齿轴。每档沿轴向移动 2 mm，螺母由叉架限转。,16
+90.1  •  MICROMETER   /   MIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,3
+90.1  •  MICROMETER   /   MIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,2
+90.2  •  MICROMETER   /   TENTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,三量程的第 2 路。丝杠调轴向位置，摇臂推动长齿轴。每档沿轴向移动 2 mm，螺母由叉架限转。,16
+90.2  •  MICROMETER   /   TENTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,3
+90.2  •  MICROMETER   /   TENTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,2
+90.3  •  MICROMETER   /   HUNDREDTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,三量程的第 3 路。丝杠调轴向位置，摇臂推动长齿轴。每档沿轴向移动 2 mm，螺母由叉架限转。,16
+90.3  •  MICROMETER   /   HUNDREDTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,3
+90.3  •  MICROMETER   /   HUNDREDTH,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,摇臂上的输入轮与沿整个读出长度滚切的长齿轴。,2
+90A  •  PERIOD   /   TURNS,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,D1、D2、D3 右侧取力。D2 端轮用套轴围住行星架的芯轴，二者各自转动。,27
+90A  •  PERIOD   /   TURNS,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,D1、D2、D3 右侧取力。D2 端轮用套轴围住行星架的芯轴，二者各自转动。,14
+90F  •  SETTING   /   SELECTOR,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,外翼转动带槽套筒，导销推动换挡环。内钮经六角芯轴转动滑套，每个定位点仅接入一对丝杠与读数支路。,4
+90G  •  DIAL   /   TRIM CAP,"O06 | B • white ring, section depth H",B | O06 白圈，厚度及嵌入方式按涂漆推定。,周期内旋钮端面白圈。,1
+90G  •  SETTING   /   TRANSFER BRIDGES,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,前三根传动轴及复合轮共用轴承桥。后部小轮和输入轴的推力座。,28
+90H  •  SETTING   /   SHIFT CAM,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,外翼带动双槽鼓。两只销沿导板直线移动，止推环推动六角滑套，内轴可独立旋转。,16
+90H  •  SETTING   /   SHIFT CAM,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage / O06 M09 | H 滑叉导耳与装配定位销推定",H | 功能等效,外翼带动双槽鼓。两只销沿导板直线移动，止推环推动六角滑套，内轴可独立旋转。，新增导耳定位孔 H,2
+90J  •  SETTING   /   THREE SCREWS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,后三只滑动小轮择一，通过等效换向列带动一根丝杠。每转两圈移动 2 mm。,23
+90J  •  SETTING   /   THREE SCREWS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 齿形与比例按运动关系选取,后三只滑动小轮择一，通过等效换向列带动一根丝杠。每转两圈移动 2 mm。,12
+90K  •  SETTING   /   COUNTER INPUTS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,前三只滑动小轮择一接入周期读数。两只红字轮对应的中继轴同轴，轴端各自支承。,6
+90K  •  SETTING   /   COUNTER INPUTS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 齿形与比例按运动关系选取,前三只滑动小轮择一接入周期读数。两只红字轮对应的中继轴同轴，轴端各自支承。,6
+90L  •  SETTING   /   DRUM TRANSFERS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,三排轮系分别向数字鼓两端引出。左轴带白字整分双鼓，右侧空心轴带百分位，内芯轴带十分位。,33
+90L  •  SETTING   /   DRUM TRANSFERS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 齿形与比例按运动关系选取,三排轮系分别向数字鼓两端引出。左轴带白字整分双鼓，右侧空心轴带百分位，内芯轴带十分位。,19
+90M  •  SETTING   /   BEARING SPIDERS,M02 M08 M09 M11 | H K3 与圈数支架定位由原轴距及孔位推定,H | 隐藏紧固关系推定,桥架贯穿螺钉，沿原孔加长至承力板,6
+90M  •  SETTING   /   BEARING SPIDERS,"O06 M02 M08 M09 M11 RU5 | H • selector transmission, fits and linkage",H | 功能等效,双层桥板支承调节惰轮的两端。输入中继轮轴线共用，两个轴端插入同一固定衬套，各自转动。,123
+90P  •  Decimal carrier feet,M02 M08 M09 M11 | H K3 与圈数支架定位由原轴距及孔位推定,H | 功能等效,K3 的十分位支座：原有对穿孔接到显示层底板，以隔柱让开两面惰轮。,2
+90Q  •  Keyed selector guides,O06 M09 | H 滑叉导耳与装配定位销推定,H | 功能等效,使两侧导耳能在盲孔中定位。面板轴向取下时销留在叉座。,4
+91  •  PERIOD   /   REAR TRAIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,周期校正与换向减速夹板。,25
+91  •  PERIOD   /   REAR TRAIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,止逆输出、逐级换算、D1 与 D2 输入。等效传动，不作原厂齿数主张。,10
+91  •  PERIOD   /   REAR TRAIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,周期校正与换向减速夹板。,14
+91  •  PERIOD   /   REAR TRAIN,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,止逆输出、逐级换算、D1 与 D2 输入。等效传动，不作原厂齿数主张。,6
+91.1  •  HOLDING PAWL,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,周期补偿的止逆机构。升程端通过摩擦面，回落时由止动爪保持。行程由凸轮几何规定。,8
+91.1  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing","B | O24, M11 可见拨片；H | 长孔、内端和轴向层次",补偿棘轮 1。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91.1  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 功能等效,补偿棘轮 1。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,17
+91.1  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 每圈推进整齿，126 齿由校正增益与行程推定，实物齿数未知,补偿棘轮 1。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91.2  •  HOLDING PAWL,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,周期补偿的止逆机构。升程端通过摩擦面，回落时由止动爪保持。行程由凸轮几何规定。,8
+91.2  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing","B | O24, M11 可见拨片；H | 长孔、内端和轴向层次",补偿棘轮 2。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91.2  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 功能等效,补偿棘轮 2。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,15
+91.2  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 每圈推进整齿，126 齿由校正增益与行程推定，实物齿数未知,补偿棘轮 2。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91.3  •  HOLDING PAWL,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,周期补偿的止逆机构。升程端通过摩擦面，回落时由止动爪保持。行程由凸轮几何规定。,8
+91.3  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing","B | O24, M11 可见拨片；H | 长孔、内端和轴向层次",补偿棘轮 3。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91.3  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 功能等效,补偿棘轮 3。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,18
+91.3  •  HOLDING PAWL,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 每圈推进整齿，126 齿由校正增益与行程推定，实物齿数未知,补偿棘轮 3。拨片、爪尖与穿板枢轴刚性连接。回簧尾端固定，活动端进入拨片长孔。,1
+91A  •  PERIOD   /   BEARINGS,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,周期减速列中板与止逆爪支点。,42
+91A  •  PERIOD   /   BEARINGS,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 功能等效,螺旋锥、三根长齿轴及减速器的前后支板、油杯、轴向垫圈。板孔按轴心加工。,105
+91B  •  PERIOD   /   REAR TRANSFERS,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 功能等效,补偿输出的机械止逆支路。整分轮直接固定。十分位经一只过轮，百分位经两只过轮引到后侧。均为 1∶1，百分位反向。,13
+91B  •  PERIOD   /   REAR TRANSFERS,"M09 M11 O24 | H • restrained output via fitted back train, not a factory drawing",H | 齿形与比例按运动关系选取,补偿输出的机械止逆支路。整分轮直接固定。十分位经一只过轮，百分位经两只过轮引到后侧。均为 1∶1，百分位反向。,7
+91C  •  PERIOD   /   BACK PLATE,"M11 O24 | B/H • aperture pattern, thickness reconstructed","B | O24, M11 外轮廓和三大开口；H | 额外轴孔及背面支柱",后端承力盖板。冲压减重轮廓和观察孔参照实物。位置避开落点电机、插座和分速轮列。,1
+91C  •  PERIOD   /   BACK PLATE,"M11 O24 | B/H • aperture pattern, thickness reconstructed",H | 功能等效,后端承力盖板。冲压减重轮廓和观察孔参照实物。位置避开落点电机、插座和分速轮列。,71
+92  •  REVOLUTION COUNTER   /   DRIVE,M00 M02 M08 M09 M11 | H • transfer from the corrected channel to the 4-digit counter,H | 共轴解释及刚性传扭件，未见内部,"圈数累计。图 M02 的 012.3 与 M00 的 004,8 共同支持末位 0.1 圈。D3 通道经转向和 40/60 × 45/50 × 50/30 传至十分位，等效总速比为 −1。摩擦盘可在装订时相对转过。",1
+92  •  REVOLUTION COUNTER   /   DRIVE,M00 M02 M08 M09 M11 | H • transfer from the corrected channel to the 4-digit counter,H | 功能等效,"圈数累计。图 M02 的 012.3 与 M00 的 004,8 共同支持末位 0.1 圈。D3 通道经转向和 40/60 × 45/50 × 50/30 传至十分位，等效总速比为 −1。摩擦盘可在装订时相对转过。",32
+92  •  REVOLUTION COUNTER   /   DRIVE,M00 M02 M08 M09 M11 | H • transfer from the corrected channel to the 4-digit counter,H | 齿形与比例按运动关系选取,"圈数累计。图 M02 的 012.3 与 M00 的 004,8 共同支持末位 0.1 圈。D3 通道经转向和 40/60 × 45/50 × 50/30 传至十分位，等效总速比为 −1。摩擦盘可在装订时相对转过。",4
+92  •  REVOLUTION COUNTER   /   DRIVE,"M00 M02 M11 | H • counter slip drive, locating pin arrangement",H | 等效预紧结构,碟簧在压板外缘与调整螺母内缘之间传递预紧力。轮廓与材料均属推定，图中为压缩位。,1
+92  •  REVOLUTION COUNTER   /   DRIVE,"M00 M02 M11 | H • counter slip drive, locating pin arrangement",H | 预紧结构,碟簧预紧螺母。两个端面孔用于销式扳手，内螺纹以孔包络代替。,1
+92  •  REVOLUTION COUNTER   /   DRIVE,"M02 M08 M09 M11 O24 RU5 | H • 86.85 – 96.85 min, functional equivalent",H | 齿形与比例按运动关系选取,D03 的第二个 20 齿从动轮直连圈数芯轴，每轨转一圈，避开增速段。,1
+92  •  REVOLUTION COUNTER   /   DRIVE,M02 M08 M09 M11 | H K3 与圈数支架定位由原轴距及孔位推定,H | 隐藏紧固关系推定,桥架贯穿螺钉，沿原孔加长至承力板,3
+92G  •  Orbit counter stays,M02 M08 M09 M11 | H K3 与圈数支架定位由原轴距及孔位推定,H | 功能等效,圈数累计的输入支架和最后一级双板分别经铣削角座抵至显示承板。,11
+92P  •  COUNT   /   DRIVE FIT,"M00 M02 M11 | H • counter slip drive, locating pin arrangement",H | 共轴解释及刚性传扭件，未见内部,圈数十分位鼓与同轴套筒相接。双销规格、方位均为推定。,2
+93B  •  SIGHT   /   ACRYLIC,M00 M04 M07 O01 | B/H • analytic curvature and pressure fitting,H | 功能等效,透明弧罩、压圈、裁光片和刻线。依据照片中的单圆十字线及两侧直边。,10
+93C  •  SIGHT   /   RETAINER,M00 M04 M07 O01 | B/H • analytic curvature and pressure fitting,H | 功能等效,八处螺钉与沉台。沉孔、面板通孔从相同基准生成。,24
+93C  •  SIGHT   /   RETAINER,"M00 O16 | picked fastener circle, H section",B | 螺钉位置与平面。H | 沉孔、台阶的深度与轮廓。,压住有机玻璃和密封圈。经度、纬度和明暗窗侧各有一个铣平面。,1
+93D  •  WINDOWS   /   SCALES,M00 M04 M07 O01 | B/H • analytic curvature and pressure fitting,H | 功能等效,七处前窗及齐平内台阶、薄挡边。经度、纬度和明暗刻度各有游标基线。,21
+93E  •  WINDOWS   /   ВИТКИ,"M00 M02 | A • tenths scale, B • printed comma","A | M00 004,8，M02 012.3。B | 数字窗后逗号的位置、线宽及附着面。",圈数窗小数逗号。右起第一位为 0.1 圈。,1
+93F  •  FRAME   /   MOUNTING EYES,M00 O16 O24 O25 | B/H • proportions and forming process,B | M00 正面的金属亮边，O16 的圆孔。H | 套管翻口及材料。,四角安装耳、沉口和背面的翻边。孔位按装配基准，截面推定。,4
+93F  •  FRAME   /   MOUNTING EYES,M00 O16 | B/H,B | 照片可见安装耳前的连续横边。H | 分层、材料与板厚。,面板最外层，承载俄文标记与观察窗。四只安装耳留在背层。,1
+93G  •  WINDOWS   /   SCALE HOODS,M00 M07 O16 O24 | B/H • inner flange and edge depths,H | 功能等效,观察窗的金属衬壁，隔开斜向的视线和内部轮缘。,6
+93G  •  WINDOWS   /   SCALE HOODS,M00 O24 | H 纬度窗内反光片端部,H | 反光片上折边,纬度观察窗的反光片压边，靠近透明窗的背面。,2
+93H  •  HARDWARE   /   PANEL INK,M00,B | 弧线和箭头按照片取形。,明暗时段调节方向标记。,1
+93H  •  HARDWARE   /   PANEL INK,M00,B | 漆圈形状可辨，厚度按工艺推定。,黑色端面上的白环。与内芯一同转动。,4
+94  •  RS32TV   /   PLUG,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",A | 32 位凸针。截面与孔距 B。,后插座。32 根凸针、瓷芯、外螺纹、安装平台、5 位与 7 位接线排。功能分配未知。,32
+94  •  RS32TV   /   PLUG,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",H | 功能等效,后插座。32 根凸针、瓷芯、外螺纹、安装平台、5 位与 7 位接线排。功能分配未知。,81
+94A  •  RS32TV   /   TERMINAL STRIPS,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",A | 5 + 7 端位。B/H | 孔距、厚度、方向。,接线排、铜眼与端子封漆。末端线色和去向只有部分影像依据。,2
+94A  •  RS32TV   /   TERMINAL STRIPS,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",B | O24 O16 E16 可见斜边和两个对角沉孔，伸出长度按投影比例复原。,接线排、铜眼与端子封漆。末端线色和去向只有部分影像依据。,1
+94A  •  RS32TV   /   TERMINAL STRIPS,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",B | O24 红漆位置，E16 端子排背面，遮挡部分定位按孔对应推定。,接线排、铜眼与端子封漆。末端线色和去向只有部分影像依据。,4
+94A  •  RS32TV   /   TERMINAL STRIPS,"E15 E16 O16 O24 / electronics §external connector | A/B • RS32TV, 7/5, H • routing",H | 功能等效,接线排、铜眼与端子封漆。末端线色和去向只有部分影像依据。,97
+95  •  CONTROL   /   RELAYS,E03 E04 O24,B | 比例重建,酚醛基板、电子元件及穿板端头。四只继电器、锗功率晶体管和分立元件。,1
+95  •  CONTROL   /   RELAYS,"E03 E04 O24 M14 / electronics §overview | A/B • silhouettes, H • routing and section",H | 功能等效,酚醛基板、电子元件及穿板端头。四只继电器、锗功率晶体管和分立元件。,331
+95D  •  CONTROL   /   CARD SUPPORTS,"M01 M20 O01 O16 O24 E03 E04 | H • concealed joints, supporting lands and fastener patterns",H | 功能等效,板端金属孔的支柱和固定耳，孔位按照片，背部的固定方式按空间重建。,6
+95E  •  CONTROL   /   TERMINAL SIDE,E04 O16 M14 E03 | B • solder-side details; H • hidden joints and fastening,B | 位置及颜色，H | 长度受明暗盘约束,功率管引出端可见的浅绿色套管。没有读出管材牌号。,2
+95E  •  CONTROL   /   TERMINAL SIDE,E04 O16 M14 E03 | B • solder-side details; H • hidden joints and fastening,B | 可见束套。H | 截面,E04 板端绿色包覆层。开口位置及嵌套按分线和绑扎空间推定。,1
+95E  •  CONTROL   /   TERMINAL SIDE,E04 O16 M14 E03 | B • solder-side details; H • hidden joints and fastening,H | 功能等效,电路板焊接面。整理电源管绝缘套、分线及布带缠绕。端点依据可见的束线位置，不推断电路网表。,68
+95F  •  CONTROL   /   END TABS,O16 M14 E04 | H • hidden end brackets; B • unobstructed loom,H | 功能等效,保留底部两端折耳，孔套与夹板是装配推定。实物照片里可直接看到跨过明暗盘的主束。,13
+96  •  CASE   /   REAR COVER,"E15 O24 O25 M00 M20 | B/H • lip dimensions, fasteners, wall gauge",H | 功能等效,带后凸台及插座缺角的薄壁机壳。正面敞开，沿后方抽离。,6
+96A  •  CASE   /   ANCHORS,"E15 O24 O25 M00 M20 | B/H • lip dimensions, fasteners, wall gauge",H | 功能等效,外壳固定螺钉、内侧螺纹块与封漆。螺钉在检查模式下随罩壳移出。,32
+96B  •  SEATS   /   PULSE GROUP,M08 M19 E05 E06 M01 | B/H,H | 功能等效,两套执行器的磁轭钻孔、减速轮侧垫圈与导向件。,11
+96D  •  ORBIT   /   4300 вит,M08 | A/H,H | 功能等效,轨道电磁铁，漆包线、绝缘及引出。绕法按可用容积重建。,7
+96D  •  ORBIT   /   4300 вит,"M08 • 4300 вит | H • wire gauge, polarity not established",A/H | 圈数见标记，其余推定,轨道线圈。单根中心线由负端绕至正端。View 46 开窗，47 全匝，其余视图取最外一层。,1
+96D  •  ORBIT   /   4300 вит,"M08 • R 200 +15% −5%, 4300 вит",A/B | 字样可见，笔迹位置按比例,轨道电磁铁手写标签。按照片重描字形。,1
+96E  •  MAGNET   /   KEEPER,"M01, M08 | B/H",H | 功能等效,压板、止退头与保险丝。按成对螺钉和深绿漆重建。,33
+96F  •  EARTH   /   BOBBIN,M19 | B/H,H | 功能等效,日转电磁铁。保留独立线包，匝数和线规未知。,7
+96G  •  IMPULSE   /   OVERRUN (H),Direct • 12 V | H,H | 共轴解释及刚性传扭件，未见内部,试验模型的带隙驱动肩。销与槽给出 0.025 rad 角行程。单向阻力用原记录的等效力矩表示。,1
+96G  •  IMPULSE   /   OVERRUN (H),Direct • 12 V | H,H | 功能等效,试验模型的带隙驱动肩。销与槽给出 0.025 rad 角行程。单向阻力用原记录的等效力矩表示。,7
+96G  •  IMPULSE   /   OVERRUN (H),Globus-12V/Direct • H,H | 共轴解释及刚性传扭件，未见内部,槽盘跟随 20 齿小轮，允许相对于棘轮短时超前。,1
+96G  •  Pulse abutments,E06 M19 | H 位置,H | 字样可见，位置推定,原件支架可见 18，印字位置随等效支架调整,1
+96G  •  Pulse abutments,E06 M19 | H 背面柱座、紧固尺寸、限程位置推定,H | 功能等效,止退爪的固定导座与轴承板均通过桥架连至机架，摆臂自由转动,29
+96G  •  Pulse abutments,E06 M19 | H 背面柱座、紧固尺寸、限程位置推定,H | 止挡螺母外形据 E06 M19，位置与功能推定,锁定备用限程螺钉，非驱动件,2
+96G  •  Pulse abutments,M08 E06 | H 轨道通道类推，内侧连接推定,H | 功能等效,止退爪的固定导座与轴承板均通过桥架连至机架，摆臂自由转动,29
+96G  •  Pulse abutments,M08 E06 | H 轨道通道类推，内侧连接推定,H | 止挡螺母外形据 E06 M19，位置与功能推定,锁定备用限程螺钉，非驱动件,2
+96H  •  Day wheel bearing stays,M19 M08 | H 日轴跨接及止动板隐藏侧无直接视图,H | 功能等效,从日周输出轴的两片轴承板向脉冲侧板传力。避让日轮、进给轮及相邻中继。,10
+96H  •  INDEX   /   COMPRESSION,Direct / M08 M19 E06 | H • compression and captured guide,H | 线径、支承、圈数推定,棘爪压簧，约束在导向销之间,4
+96H  •  INDEX   /   COMPRESSION,Direct / M08 M19 E06 | H • compression and captured guide,H | 线径、支承、圈数推定,衔铁回位弹簧，在磁轭与衔铁之间受压。,2
+96H  •  INDEX   /   COMPRESSION,M08 M19 E06 | H,H | 功能等效,两只衔铁回簧和四只棘爪预压簧。线径、圈数、支承和位置按装配空间推定。,6
+97  •  ECLIPSE   /   SCALES,"M00 M14 O16 M23 | Sirius §ИНК, Shirriff §light/shadow | A/B • wheel topology & graduations",B | 比例重建,明暗盘。外白环两处四分之一开口，内环涂黑两个四分区。蓝标为每轨百分数，红标为固定分钟。,51
+97B  •  ECLIPSE   /   INDEXING,M14 M23 M00 O16 | H • exact preset drive & hidden clutch geometry unknown,H | 功能等效,明暗设定等效支路。随盘滚动的齿轮与旋钮之间留端面离合间隙，调整是装订位置演示。,20
+97B  •  ECLIPSE   /   INDEXING,M14 M23 M00 O16 | H • exact preset drive & hidden clutch geometry unknown,H | 齿形与比例按运动关系选取,明暗设定等效支路。随盘滚动的齿轮与旋钮之间留端面离合间隙，调整是装订位置演示。,8
+97C  •  ECLIPSE   /   SUPPORT,"M00 M14 O16 M23 | Sirius §ИНК, Shirriff §light/shadow | A/B • wheel topology & graduations | H • post depth and fixing seats",B | O16 四角扁桥，几何由透视校正估计，18 为该件的可见白色标记。,明暗轮外侧的四角桥板和轴衬。弧形开口可见限位销。,1
+97C  •  ECLIPSE   /   SUPPORT,"M00 M14 O16 M23 | Sirius §ИНК, Shirriff §light/shadow | A/B • wheel topology & graduations | H • post depth and fixing seats",H | 功能等效,明暗轮外侧的四角桥板和轴衬。弧形开口可见限位销。,23
+97C  •  ECLIPSE   /   SUPPORT,M14 O16 | H 上侧约束位置仅据两端座、轴及手轮避让推定,H | 缩短后定位肩,固定明暗盘上衬套，借两个原有止口定位，避开百分盘、调节齿圈和交轴。无新增传动。,2
+97C  •  ECLIPSE   /   SUPPORT,O16,A | 可见 18，含义不作判断。,O16 桥板上的白色标记。,1
+97C  •  ECLIPSE   /   SUPPORT,O16 M14,B | 头部比例，H | 螺纹与沉孔,桥板沉头开槽紧固件。,4
+97C  •  ECLIPSE   /   SUPPORT,O16 M14,B | 漆痕与沉头形状,M14 可见螺钉外侧细红色漆痕。材料未知。,4
+97D  •  INDICATORS   /   END SUPPORTS,"M01 M20 O01 O16 O24 E03 E04 | H • concealed joints, supporting lands and fastener patterns",H | 功能等效,经纬度双侧轴承的固定耳及折边。跨过旋转轮缘接到框架。,23
+97E  •  ECLIPSE   /   RIM COUPLING,"M14 O16 O24 | B • smooth face and slip slot; H • cup, journal and friction stack",B | 可见轮缘。H | 内部止口,照片中刻度带下是连续浅色轮缘。翻边内保留动力齿圈和两道支承，外圈的支承方式为推定。,1
+97E  •  ECLIPSE   /   RIM COUPLING,"M14 O16 O24 | B • smooth face and slip slot; H • cup, journal and friction stack",H | 功能等效,N4 外圈把半速公转量传给刻度盘。凸肩在外白盘侧，手调时允许相对滑移。隐藏端面的几何属工程推定。,1
+97E  •  ECLIPSE   /   RIM COUPLING,"M14 O16 O24 | B • smooth face and slip slot; H • cup, journal and friction stack",H | 压配量未实测,白盘调节齿圈 S1 的内承座。环形端面沿轴向锁紧。,1
+97E  •  ECLIPSE   /   RIM COUPLING,"M14 O16 O24 | B • smooth face and slip slot; H • cup, journal and friction stack",H | 可让位的端面联接,落在齿根以内的推力面。按空载几何间隙绘制，不模拟压紧量或打滑扭矩。,3
+97E  •  INDICATORS   /   INDEX BRACKETS,"M01 M20 O01 O16 O24 E03 E04 | H • concealed joints, supporting lands and fastener patterns",H | 功能等效,两组明暗调节轴的正交支座和定位螺钉。轴承外套固定，输入盘可转。,18
+97F  •  Sun drum inner journal,M14 O16 | H 上侧约束位置仅据两端座、轴及手轮避让推定,H | 功能等效,固定明暗盘上衬套，借两个原有止口定位，避开百分盘、调节齿圈和交轴。无新增传动。,3
+97H  •  INDICATORS   /   LONGITUDE,"O24 O16 O01 M01 | B • edge beside longitude wheel; H • riveted perimeter, bracket returns, axial capture",H | 功能等效,经度轮缘和背衬。齿圈、铆接和轴端止动按功能推定，可见边缘参考 O24。,25
+98  •  CONTROL   /   SELECTOR,"M00 E02 | Shirriff electrical §mode | A • 3 × 2, H • dimensions, sectors and wipers",H | 功能等效,三层、每层两极的三位置开关。铜滑环、静触点、轴及双刷片。触点几何为推定。,88
+98  •  CONTROL   /   SELECTOR,M00 M11 E02 | H 背面盲孔及压杆固定推定,H | 盲孔及延长杆推定,将三层选择开关的静片及两端板压紧在面板盲孔柱上，主轴和动触点独立旋转。,2
+98  •  CONTROL   /   SELECTOR,M00 M11 E02 | H 背面盲孔及压杆固定推定,H | 锁紧六角套,将三层选择开关的静片及两端板压紧在面板盲孔柱上，主轴和动触点独立旋转。,2
+98G  •  Selector posts,M00 M11 E02 | H 背面盲孔及压杆固定推定,H | 功能等效,将三层选择开关的静片及两端板压紧在面板盲孔柱上，主轴和动触点独立旋转。,2
+98H  •  Trim plate distance pieces,M00 M02 | H 双调节轴支架定位推定,H | 功能等效,双调节轴的止推板定位于面板背面两短柱。纵向拆开前视为已松开螺钉。,8
+99A  •  WIRING   /   BOARD,E04 E16 M01 M13 M14 M20 O01 O16 O24 | B/H • visible harness routes; H • terminations,H | 功能等效,端子汇接和固定绑线。背面轮廓据 E04，未核实电气端点。,37
+99B  •  WIRING   /   RETURN,"M01 M13 M20 O16 O24 E04 E16 | H • removable ends, individual wire runs and colours",H | 功能等效,由限位开关和电机焊眼引到右侧线束。只表示布线走向，不指定电路或接线针号。,30
+99B  •  WIRING   /   RS32,E04 E16 M01 M13 M14 M20 O01 O16 O24 | B/H • visible harness routes; H • terminations,H | 功能等效,RS 后部焊杯、截短的黑色线束及两侧接线排。模拟拆下后的断头。针脚分配及使用数未知。,54
+99C  •  WIRING   /   PERIMETER,E04 E16 M01 M13 M14 M20 O01 O16 O24 | B/H • visible harness routes; H • terminations,H | 功能等效,由控制板沿下缘翻过齿轮支架，再转向侧壁和后插座。外观据照片，隐藏的分支和绑点按间隙重建。,86
+99C  •  WIRING   /   PERIMETER,M20 O16 E15 | H 束线护套壁厚,H | 护套截面推定,收拢绑扎套内径，位置与线束既有路径不变。,2
+99C  •  WIRING   /   SELECTOR,"M01 M13 M20 O16 O24 E04 E16 | H • removable ends, individual wire runs and colours",H | 功能等效,三层转换开关引线。选取每片两处焊眼示意收束，未推定电气端序。,13
+99D  •  WIRING   /   CLIPPED SLEEVE,"O16 O24 M11 M13 E09 | B • tan sleeve & folded clip, H • contents and concealed routing","B | O16, O24 可辨折弯绑片；H | 螺钉、厚度和端部",穿过后盖板与接线座之间的护套。外形有多角度照片，内部六芯排列、接头和隐藏走向为拟合路线。,1
+99D  •  WIRING   /   CLIPPED SLEEVE,"O16 O24 M11 M13 E09 | B • tan sleeve & folded clip, H • contents and concealed routing","B | O16, O24 弧线路径；H | 六芯数量及隐藏段",穿过后盖板与接线座之间的护套。外形有多角度照片，内部六芯排列、接头和隐藏走向为拟合路线。,1
+99D  •  WIRING   /   CLIPPED SLEEVE,"O16 O24 M11 M13 E09 | B • tan sleeve & folded clip, H • contents and concealed routing",H | 功能等效,穿过后盖板与接线座之间的护套。外形有多角度照片，内部六芯排列、接头和隐藏走向为拟合路线。,18

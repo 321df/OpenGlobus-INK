@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e15">
+<title>OpenGlobus · ИНК-2С 机械式航天导航仪</title>
+<meta name="description" content="在浏览器里旋转苏联 Globus ИНК-2С 导航仪，追踪双路计时传动，查看装配动画和落点实验。">
+<meta property="og:image" content="https://321df.github.io/OpenGlobus-INK/assets/02.jpg">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/mark.svg">
+</head>
+<body>
+<header><div class="rail top"><a class="brand" href="./"><img src="assets/mark.svg" alt="" width="38" height="38">OpenGlobus</a>
+<nav><a href="#demo">装配短片</a><a href="#plates">机构图版</a><a href="Viewer/bench.html">传动实验台</a><a class="repo" href="https://github.com/321df/OpenGlobus-INK">GitHub ↗</a></nav></div></header>
+<main class="rail">
+<section class="hero">
+<div class="intro"><div class="eyebrow"><i></i>苏联航天仪器　/　开源重建</div>
+<h1>Globus <span lang="ru">ИНК-2С</span></h1>
+<h2>机械式航天导航仪</h2>
+<p>从一秒的电脉冲，到地球仪上的一个位置。沿着棘轮、差速器与同轴传动，观察这台机械计算机如何追踪飞船。</p>
+<div class="actions"><a class="primary" id="enter" href="Viewer/index.html#2">进入三维模型 <b>↗</b></a><a class="secondary" href="#demo"><span class="play"></span> 看装配</a></div>
+<div class="spec">4,759 个零件对象　·　109 个观察位</div>
+</div>
+<div class="instrument">
+<a class="photo" id="zoom" href="assets/02.jpg" target="_blank" rel="noopener"><img src="assets/02.jpg" id="hero" alt="前面板、地球仪、机芯和后盖沿安装方向展开" width="1800" height="1200" fetchpriority="high"></a>
+<div class="switch" role="group" aria-label="切换预览视角">
+<button data-v="0">整机</button><button data-v="1">去壳</button><button data-v="2" aria-pressed="true">拆解</button><button data-v="6">球内</button><button data-v="15">差速器</button>
+</div></div>
+</section>
+<div class="split" id="demo">
+<div class="feature"><div class="eyebrow"><i></i>01　/　装配短片</div><h2>从机芯到整机</h2>
+<p>后罩与前板就位，透明罩沿轴线装入。试车时，对照十字线下的球面与左侧纬度盘，看它们一起转动。</p>
+<a href="https://github.com/321df/OpenGlobus-INK/releases/latest/download/Globus-Assembly.blend" class="jump">下载 80 秒 Blender 装配工程 ↓</a></div>
+<video muted playsinline controls loop preload="metadata" poster="assets/00.jpg" aria-label="机芯封装与落点预报动画，无声"><source src="assets/assembly.mp4" type="video/mp4"><a href="assets/assembly.mp4">下载装配短片</a></video></div>
+<section id="plates"><div class="eyebrow"><i></i>02　/　机构图版</div><h2>沿着传动路径看</h2>
+<div class="gallery">
+<a href="Viewer/index.html#45"><img loading="lazy" src="assets/45.jpg" width="1800" height="1200" alt="轨道电磁铁"><strong>电脉冲与棘轮　↗</strong><p>找到绿色线圈，追踪衔铁如何带动棘爪。</p></a>
+<a href="Viewer/index.html#24"><img loading="lazy" src="assets/24.jpg" width="1800" height="1200" alt="周期调节轮系与数字鼓"><strong>周期调节机构　↗</strong><p>选择整分、十分位或百分位，观察滚筒与轮系。</p></a>
+<a href="Viewer/index.html#12"><img loading="lazy" src="assets/12.jpg" width="1800" height="1200" alt="电机与双孔铝梁"><strong>梁下横轴　↗</strong><p>从电机经过蜗杆，观察双孔梁下的取力位置。</p></a>
+</div></section>
+<section class="split lab"><div class="feature"><div class="eyebrow"><i></i>03　/　动力学实验</div><h2>回零后，球架为何还有偏差？</h2><p>切换 12 V 落点工况，沿时间轴比较摆臂、球架和极轴。实验台回放 C++ 预计算数据，三维模型另提供手动运动学操控。</p><a href="Viewer/bench.html" class="jump">打开传动实验台 ↗</a></div><a href="Viewer/bench.html"><img src="assets/13.jpg" width="1800" height="1200" alt="落点电机与减速轮系" loading="lazy"></a></section>
+</main>
+<footer class="rail"><p>独立研究项目 · 可见结构按实物资料重建，隐藏连接与载荷参数含推定。公开版球面使用经纬网。</p>
+<div><a href="https://github.com/321df/OpenGlobus-INK">源代码</a><a href="https://github.com/321df/OpenGlobus-INK/releases/latest">离线下载</a><a href="References/Index.csv">资料索引</a><a href="https://github.com/321df/OpenGlobus-INK/blob/main/NOTICE.md">GPLv3 · CC BY-SA 4.0</a></div></footer>
+<script>
+const choices=[...document.querySelectorAll('.switch button')],view=document.getElementById('hero');
+choices.forEach(button=>button.addEventListener('click',()=>{
+ const key=button.dataset.v;
+ choices.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.getElementById('enter').href='Viewer/index.html#'+key;
+ document.getElementById('zoom').href=view.src='assets/'+key.padStart(2,'0')+'.jpg';
+ view.alt='Globus ИНК-2С · '+button.textContent;
+}));
+</script>
+</body></html>

@@ -1,0 +1,27 @@
+{
+  "master": "a9b49752b6ecd2a1ea5c58e97198a97074ce19f1399bdd8cee43b710deb6b101",
+  "timeline_sha256": "9fd255fdfe60d7196895a28318fdd789745296949931a646c5bf1de011848cc1",
+  "score": "42fc148f536ec7960ecc66c1dfdd041c3977e32b3db8b176b05ae52b2982e2ec",
+  "poses": 1920,
+  "final_visible": 4759,
+  "no_switch_inside_shots": true,
+  "open_return_frame": 1058,
+  "closed_at": 1788,
+  "open_orbit_objects": 4434,
+  "orbital_seconds": 1082,
+  "matrices_checked": 2016739,
+  "displacement_mm": 7.62939453125e-05,
+  "basis": 3.3291332674489915e-06,
+  "invalid_drivers": [],
+  "stroke_deg": 74.0,
+  "end_state": [
+    1920,
+    74.0,
+    2.548985242843628,
+    0.1607472151517868,
+    -4.991641521453857,
+    -0.6188656091690063,
+    -0.6515596508979797,
+    0.4387202560901642
+  ]
+}

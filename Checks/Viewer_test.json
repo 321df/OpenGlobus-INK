@@ -1,0 +1,49 @@
+{
+  "passes": 259,
+  "vars": 1093,
+  "recs": 283087,
+  "rot_max_rad": 5.960464477539063e-8,
+  "translation_max_mm": 0,
+  "morph_max": 0,
+  "max": 5.960464477539063e-8,
+  "worst": [
+    {
+      "d": 5.960464477539063e-8,
+      "name": "Landing setting ↻",
+      "key": "rotation_euler[2]",
+      "f": 1,
+      "expected": 0.6632251739501953,
+      "actual": 0.6632251143455505
+    },
+    {
+      "d": 4.235164736271502e-22,
+      "name": "Δ  •  Direct  |  12 V record",
+      "key": "[\"IO\"]",
+      "f": 1102.75,
+      "expected": 5.568181142947062e-15,
+      "actual": 5.568181566463536e-15
+    }
+  ],
+  "float32": {
+    "meshes": 2122,
+    "vertices": 7440108,
+    "triangles": 7851530,
+    "shapes": 69,
+    "coil_centres": 378671,
+    "sha256_failures": 0
+  },
+  "worlds": {
+    "number": 44535,
+    "positions": 80,
+    "translation_component_mm": 0.000021472861135407584,
+    "basis_component": 4.7338368627629357e-7,
+    "worst": [
+      "Q3  ·  upset head.009",
+      2221,
+      2,
+      1,
+      137.875985607217,
+      137.87600708007812
+    ]
+  }
+}

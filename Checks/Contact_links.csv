@@ -1,0 +1,39 @@
+﻿接触类别,件 A,名称 A,件 B,名称 B,作用与限制
+rack,P2316,λ  ·  hobbed rack,P2317,λ  ·  instrument pinion  ·  20T,横槽滑架把主摆臂销的轴向分量传给齿条和 20 齿小轮。
+cam,P2418,λ  ·  envelope cam,P2482,λ  ·  rolling shoe,主凸轮按主夹爪上滚轮中心轨迹反算。
+cam,P2430,λ  ·  return cam,P2477,λ  ·  return shoe,回程凸轮在另一工作层约束回程摆臂。
+slot,P2465,λ  ·  metering roller pin,P2491,λ  ·  pin slot,销在横槽内侧向滑动，输出齿条方向的位移。
+preload,P2460,λ  ·  extension spring,P2481,λ  ·  return spring stud,弹簧连接两摆臂，几何约束下两簧眼距离恒定。未解力。
+rack,P2326,φ  ·  hobbed rack,P2327,φ  ·  instrument pinion  ·  20T,横槽滑架把主摆臂销的轴向分量传给齿条和 20 齿小轮。
+cam,P2406,φ  ·  envelope cam,P2455,φ  ·  rolling shoe,主凸轮按主夹爪上滚轮中心轨迹反算。
+cam,P2417,φ  ·  return cam,P2450,φ  ·  return shoe,回程凸轮在另一工作层约束回程摆臂。
+slot,P2436,φ  ·  metering roller pin,P2487,φ  ·  pin slot,销在横槽内侧向滑动，输出齿条方向的位移。
+preload,P2431,φ  ·  extension spring,P2454,φ  ·  return spring stud,弹簧连接两摆臂，几何约束下两簧眼距离恒定。未解力。
+pulse,P0728,Spring dog.001,P0719,RW • 60 teeth,驱动爪推进棘轮。按离散动力学轨迹追踪爪尖。
+pulse,P0727,Spring dog,P0719,RW • 60 teeth,止逆爪限制回转。按离散动力学轨迹追踪爪尖。
+pulse,P0758,Spring dog.003,P0749,RW • 60 teeth.001,驱动爪推进棘轮。按离散动力学轨迹追踪爪尖。
+pulse,P0757,Spring dog.002,P0749,RW • 60 teeth.001,止逆爪限制回转。按离散动力学轨迹追踪爪尖。
+detent,P2950,C1  ·  detent,P2960,C1  ·  ratchet 126T,锥轮回程时，止逆爪保持棘轮输出。
+clutch,P2951,C1  ·  friction facing,P2949,C1  ·  clutch plate,正程摩擦传动，回程允许滑移。未求解实际摩擦系数。
+roller,P2501,PC  ·  variable spiral cone,P2518,C1  ·  roller tyre,螺旋锥的一条轨迹驱动一只随动臂。
+detent,P2977,C2  ·  detent,P2985,C2  ·  ratchet 126T,锥轮回程时，止逆爪保持棘轮输出。
+clutch,P2978,C2  ·  friction facing,P2976,C2  ·  clutch plate,正程摩擦传动，回程允许滑移。未求解实际摩擦系数。
+roller,P2501,PC  ·  variable spiral cone,P2539,C2  ·  roller tyre,螺旋锥的一条轨迹驱动一只随动臂。
+detent,P3004,C3  ·  detent,P3012,C3  ·  ratchet 126T,锥轮回程时，止逆爪保持棘轮输出。
+clutch,P3005,C3  ·  friction facing,P3003,C3  ·  clutch plate,正程摩擦传动，回程允许滑移。未求解实际摩擦系数。
+roller,P2501,PC  ·  variable spiral cone,P2560,C3  ·  roller tyre,螺旋锥的一条轨迹驱动一只随动臂。
+intermittent,P0800,Drive segment,P0798,Carry pinion 18T.001,低位过 9 时仅 2 齿参与。完整节圆按 20 齿，两齿共 36°，传递轮进 40°。
+dwell,P0816,Stop disc,P0804,Dwell star • 9,进位区释放星轮，其余阶段限制传递轴转动。
+intermittent,P0822,Drive segment.001,P0820,Carry pinion 18T.003,低位过 9 时仅 2 齿参与。完整节圆按 20 齿，两齿共 36°，传递轮进 40°。
+dwell,P0838,Stop disc.001,P0826,Dwell star • 9.001,进位区释放星轮，其余阶段限制传递轴转动。
+intermittent,P0844,Drive segment.002,P0842,Carry pinion 18T.005,低位过 9 时仅 2 齿参与。完整节圆按 20 齿，两齿共 36°，传递轮进 40°。
+dwell,P0860,Stop disc.002,P0848,Dwell star • 9.002,进位区释放星轮，其余阶段限制传递轴转动。
+intermittent,P0878,LA  ·  Drive segment,P0873,LA  ·  Carry pinion 18T.001,低位过 9 时仅 2 齿参与。完整节圆按 20 齿，两齿共 36°，传递轮进 40°。
+dwell,P0910,LA  ·  Stop disc,P0886,LA  ·  Dwell star • 9,进位区释放星轮，其余阶段限制传递轴转动。
+intermittent,P0879,LA  ·  Drive segment.001,P0875,LA  ·  Carry pinion 18T.003,低位过 9 时仅 2 齿参与。完整节圆按 20 齿，两齿共 36°，传递轮进 40°。
+dwell,P0911,LA  ·  Stop disc.001,P0887,LA  ·  Dwell star • 9.001,进位区释放星轮，其余阶段限制传递轴转动。
+spline,P2609,K3  ·  male hex,P2607,K3  ·  broached hex quill,内钮经六角配合向滑套传递转角，同时允许轴向位移。
+selector,P2656,K3  ·  two-start slotted barrel,P2649,K3  ·  opposed trunnion,外翼转动使拨销在导耳槽内直移。双槽同时作用在同一止推环。
+selector,P2656,K3  ·  two-start slotted barrel,P2650,K3  ·  opposed trunnion.001,外翼转动使拨销在导耳槽内直移。双槽同时作用在同一止推环。
+thrust,P2653,K3  ·  shift fork,P2654,K3  ·  thrust flange,止推环推移旋转滑套的两侧凸缘。模型保留展示间隙。
+thrust,P2653,K3  ·  shift fork,P2655,K3  ·  thrust flange.001,止推环推移旋转滑套的两侧凸缘。模型保留展示间隙。

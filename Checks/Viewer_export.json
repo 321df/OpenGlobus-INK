@@ -1,0 +1,13 @@
+{
+  "position_storage": "lossless float32 local XYZ",
+  "maxerr_um": 0,
+  "total_bytes": 198430676,
+  "metadata_bytes": 1926108,
+  "meshes": 2122,
+  "materials": 105,
+  "stored": 51722964,
+  "vertices": 7440108,
+  "faces": 7851530,
+  "placed_triangles": 12658342,
+  "placed": 4822
+}

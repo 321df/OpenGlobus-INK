@@ -1,0 +1,30 @@
+﻿pair,A,B,class,n_a,n_b,spin_a,spin_b,phase_rad_x_pitch,angular_residual
+1,T  ·  40T,S  ·  40T,train,40,40,+1*T,+1*S,+40*T+40*S,0.0
+2,S  ·  20T,K  ·  40T,train,20,40,+1*S,+1*K,+20*S+40*K,0.0
+3,K  ·  52T,L5  ·  64T,train,52,64,+1*K,+1*L5,+52*K+64*L5,2.1344341050166804e-07
+4,L5  ·  64T,D05A  ·  26T,train,64,26,+1*L5,-1*D05A,+64*L5-26*D05A,6.493023931852804e-07
+5,K  ·  42T,L7  ·  32T,train,42,32,+1*K,+1*L7,+42*K+32*L7,7.470519420849087e-07
+6,L7  ·  32T,D07A  ·  24T,train,32,24,+1*L7,-1*D07A,+32*L7-24*D07A,4.2688682455604976e-07
+7,Orbital coupling • 36T,D05B  ·  36T,train,36,36,+1*G,+1*D05B,+36*G+36*D05B,6.034970425616848e-07
+8,Daily coupling • 36T,D08A  ·  36T,train,36,36,+1*G+1*R1,-1*D08A,+36*G+36*R1-36*D08A,2.524487751287552e-06
+15,D07B  ·  36T,J7  ·  30T,train,36,30,+1*D07B,+1*J7,+30*J7+36*D07B,1.280660466562722e-06
+16,J7  ·  30T,J8  ·  23T,train,30,23,+1*J7,+1*J8,+30*J7+23*J8,6.403302350577178e-07
+17,J8  ·  23T,D08B  ·  36T,train,23,36,+1*J8,+1*D08B,+23*J8+36*D08B,6.771634240010371e-07
+72,D05 A bevel • 24T,D05 A planet • 24T,bevel,24,24,+1*D05A,+1*D05P,+24*D05A+24*D05P,0.0
+73,D05 A bevel • 24T,D05 B planet • 24T,bevel,24,24,+1*D05A,+1*D05Q,+24*D05A+24*D05Q,0.0
+74,D05 B bevel • 24T,D05 A planet • 24T,bevel,24,24,+1*D05B,+1*D05P,+24*D05B+24*D05P,0.0
+75,D05 B bevel • 24T,D05 B planet • 24T,bevel,24,24,+1*D05B,+1*D05Q,+24*D05B+24*D05Q,0.0
+80,D07 A bevel • 24T,D07 A planet • 24T,bevel,24,24,+1*D07A,+1*D07P,+24*D07A+24*D07P,0.0
+81,D07 A bevel • 24T,D07 B planet • 24T,bevel,24,24,+1*D07A,+1*D07Q,+24*D07A+24*D07Q,0.0
+82,D07 B bevel • 24T,D07 A planet • 24T,bevel,24,24,+1*D07B,+1*D07P,+24*D07B+24*D07P,0.0
+83,D07 B bevel • 24T,D07 B planet • 24T,bevel,24,24,+1*D07B,+1*D07Q,+24*D07B+24*D07Q,0.0
+84,D08 A bevel • 24T,D08 A planet • 24T,bevel,24,24,+1*D08A,+1*D08P,+24*D08A+24*D08P,0.0
+85,D08 A bevel • 24T,D08 B planet • 24T,bevel,24,24,+1*D08A,+1*D08Q,+24*D08A+24*D08Q,0.0
+86,D08 B bevel • 24T,D08 A planet • 24T,bevel,24,24,+1*D08B,+1*D08P,+24*D08B+24*D08P,0.0
+87,D08 B bevel • 24T,D08 B planet • 24T,bevel,24,24,+1*D08B,+1*D08Q,+24*D08B+24*D08Q,0.0
+96,LM0  ·  pinion  ·  22T,LM1  ·  reduction  ·  50T,spur,22,50,+1*motor,+1*LM1,+22*motor+50*LM1,8.196227099688258e-05
+97,LM1  ·  pinion  ·  18T,LM2  ·  worm wheel input  ·  70T,spur,18,70,+1*LM1,+1*LM2,+18*LM1+70*LM2,1.366037849948043e-05
+98,TR  ·  power worm 1S,TR  ·  driven 40T,worm,1,40,-1*LM2,+1*T,-1*LM2+40*T,8.537736491120995e-07
+100,R1 • spherical relay 81T • B,R2 • spherical relay 81T • B,arc,81,81,+1*R1,+1*R2,+81*R1+81*R2,0.0
+101,R2 • spherical relay 81T • B,R3 • spherical relay 81T • B,arc,81,81,+1*R2,+1*R3,+81*R2+81*R3,0.0
+102,G · radial • 20T,G · polar • 40T,bevel,20,40,+1*R3,+1*P,+20*R3+40*P,2.668042644593527e-07

@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.blend binary
+*.gif binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.ttf binary
+*.csv -text
+Checks/** -text
+Assembly/Checks/** -text
+Source/Web/fixtures/** -text

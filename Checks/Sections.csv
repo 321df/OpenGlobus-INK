@@ -1,0 +1,65 @@
+﻿剖切替身,原编号,原件,显示工位
+CUT  /  Lithographed shell,P0008,Lithographed shell,06
+CUT  /  Lithographed shell.001,P0010,Lithographed shell.001,06
+CUT  /  Spun hemisphere,P0009,Spun hemisphere,06
+CUT  /  Spun hemisphere.001,P0011,Spun hemisphere.001,06
+CUT  /  W  ·  hollow sheath,P4745,W  ·  hollow sheath,95
+CUT 104  /  G • return stub,P0256,G • return stub,104
+CUT 104  /  φ  ·  bearing shim,P2405,φ  ·  bearing shim,104
+CUT 104  /  φ  ·  envelope cam,P2406,φ  ·  envelope cam,104
+CUT 104  /  φ  ·  notched clamp,P2409,φ  ·  notched clamp,104
+CUT 104  /  φ  ·  pilot bush,P2414,φ  ·  pilot bush,104
+CUT 104  /  φ  ·  register hub,P2416,φ  ·  register hub,104
+CUT 104  /  φ  ·  return cam,P2417,φ  ·  return cam,104
+CUT 105  /  G • coaxial drive,P0255,G • coaxial drive,105
+CUT 105  /  G • extension sleeve,P0315,G • extension sleeve,105
+CUT 105  /  λ  ·  envelope cam,P2418,λ  ·  envelope cam,105
+CUT 105  /  λ  ·  inner distance sleeve,P2419,λ  ·  inner distance sleeve,105
+CUT 105  /  λ  ·  notched clamp,P2422,λ  ·  notched clamp,105
+CUT 105  /  λ  ·  outer distance sleeve,P2423,λ  ·  outer distance sleeve,105
+CUT 105  /  λ  ·  register hub,P2429,λ  ·  register hub,105
+CUT 105  /  λ  ·  return cam,P2430,λ  ·  return cam,105
+CUT 57  /  P1  ·  T / backing shoulder,P1171,P1  ·  T / backing shoulder,57
+CUT 57  /  P1  ·  T / bronze cup,P1754,P1  ·  T / bronze cup,57
+CUT 57  /  P1  ·  T / drawn seat,P1172,P1  ·  T / drawn seat,57
+CUT 57  /  P1  ·  drilled sideplate,P1759,P1  ·  drilled sideplate,57
+CUT 57  /  T  ·  40T,P1134,T  ·  40T,57
+CUT 57  /  T  ·  boss,P1135,T  ·  boss,57
+CUT 57  /  TR  ·  end collar,P1138,TR  ·  end collar,57
+CUT 57  /  TR  ·  long steel arbor,P1139,TR  ·  long steel arbor,57
+CUT 57  /  TR • inner bearing,P2154,TR • inner bearing,57
+CUT 57  /  TR • outer bearing ring,P2155,TR • outer bearing ring,57
+CUT 58  /  TR  ·  driven 40T,P1137,TR  ·  driven 40T,58
+CUT 58  /  TR  ·  long steel arbor,P1139,TR  ·  long steel arbor,58
+CUT 58  /  TR  ·  star washer,P1143,TR  ·  star washer,58
+CUT 58  /  TR  ·  worm boss,P1144,TR  ·  worm boss,58
+CUT 59  /  TR  ·  clamp band,P1136,TR  ·  clamp band,59
+CUT 59  /  TR  ·  split collet,P1142,TR  ·  split collet,59
+CUT 76  /  Drum sleeve.003,P0511,Drum sleeve.003,76
+CUT 76  /  V3  ·  tube over counter spindle,P3303,V3  ·  tube over counter spindle,76
+CUT 77  /  V3  ·  drive pulley,P3297,V3  ·  drive pulley,77
+CUT 77  /  V3  ·  friction washer,P3298,V3  ·  friction washer,77
+CUT 77  /  V3  ·  pressure flange,P3299,V3  ·  pressure flange,77
+CUT 77  /  V3  ·  pressure nut,P3300,V3  ·  pressure nut,77
+CUT 77  /  V3  ·  pressure spring,P3301,V3  ·  pressure spring,77
+CUT 77  /  V3  ·  tube over counter spindle,P3303,V3  ·  tube over counter spindle,77
+CUT 79  /  LM2  ·  backing flange,P1100,LM2  ·  backing flange,79
+CUT 79  /  LM2  ·  power spindle,P1103,LM2  ·  power spindle,79
+CUT 79  /  LM2  ·  press boss,P1104,LM2  ·  press boss,79
+CUT 85  /  Drum sleeve.010,P0518,Drum sleeve.010,85
+CUT 85  /  K3  ·  bronze ferrule,P2722,K3  ·  bronze ferrule,85
+CUT 85  /  K3  ·  nested quill,P2739,K3  ·  nested quill,85
+CUT 85  /  K3  ·  wheel seat,P2742,K3  ·  wheel seat,85
+CUT 87  /  PC  ·  adjusting collar,P2492,PC  ·  adjusting collar,87
+CUT 87  /  PC  ·  adjusting collar.001,P2493,PC  ·  adjusting collar.001,87
+CUT 87  /  PC  ·  cam spindle,P2494,PC  ·  cam spindle,87
+CUT 87  /  PC  ·  variable spiral cone,P2501,PC  ·  variable spiral cone,87
+CUT 97  /  C1  ·  Belleville,P2946,C1  ·  Belleville,97
+CUT 97  /  C1  ·  adjustable washer,P2947,C1  ·  adjustable washer,97
+CUT 97  /  C1  ·  clutch plate,P2949,C1  ·  clutch plate,97
+CUT 97  /  C1  ·  friction facing,P2951,C1  ·  friction facing,97
+CUT 97  /  C1  ·  inner driving plate,P2954,C1  ·  inner driving plate,97
+CUT 97  /  C1  ·  input quill,P2508,C1  ·  input quill,97
+CUT 97  /  C1  ·  pack spacer,P2955,C1  ·  pack spacer,97
+CUT 97  /  C1  ·  retainer ring,P2964,C1  ·  retainer ring,97
+CUT 97  /  C1  ·  spacing bush,P2968,C1  ·  spacing bush,97
