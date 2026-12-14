@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Globus · ИНК-2С 航天导航仪</title>
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="height:0;width:0;position:absolute">
+<symbol id="orb" viewBox="0 0 42 42">
+<circle cx="21" cy="21" r="15"/><ellipse cx="21" cy="21" rx="7.2" ry="15" transform="rotate(-28 21 21)"/><path d="M6.2 18Q19 22 30 8.9M11.7 32.6Q22 20 35.9 24"/><ellipse cx="21" cy="21" rx="22" ry="5" transform="rotate(-28 21 21)"/><circle cx="38.4" cy="9.76" r="2.1" style="fill:currentColor;stroke:none"/>
+</symbol>
+<symbol id="movie" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M4 5.5h16M4 12h16M4 18.5h16"/></symbol>
+<symbol id="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 11.3h1v5h1M11 16.3h1M12 8v.1"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.6"/><path d="m16 16 5 5"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="m6 14.5 6-6 6 6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M9 5H4v15h15v-5M13 4h7v7M10 14 20 4"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.7 20 12 7 19.3z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.7"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="M5 5v14M19 5.5 9 12l10 6.5z"/></symbol>
+<symbol id="reload" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.4 8.4 0 1 1 .8 6"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M3 7l8 4v10l-8-4ZM3 7 13 3l8 4-10 4M21 7v10l-10 4M7.5 9v10m0-10L17 5m0 0v3m0 10v-4"/></symbol>
+<symbol id="max" viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M4 16v4h4M16 20h4v-4"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM12 22V12m0 0L3 7m9 5 9-5"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.65"/><path d="m3 18 6-5 3 2 4-5 5 6"/></symbol>
+<symbol id="src" viewBox="0 0 24 24"><path d="M5 20a2 2 0 0 1 2-3h12V3H7a2 2 0 0 0-2 2ZM5 19q0 2 2 2h12M18 17v4M9 8h6M9 11h4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="#0" title="返回整机" id="logo"><svg><use href="#orb"/></svg><span>GLOBUS</span><em>ИНК-2С</em></a>
+ <nav><button data-page="live" class="active"><svg><use href="#cube"/></svg>三维模型</button><a href="../index.html#demo" class="movieGo" title="装配短片"><svg><use href="#movie"/></svg>预览</a><button data-page="photos"><svg><use href="#photo"/></svg>摄影图版</button><button data-page="source"><svg><use href="#src"/></svg>资料索引</button><a href="./bench.html" class="benchGo" title="落点传动实验台 · 12 V"><span>传动</span>实验台</a></nav>
+ <div class="end"><a href="https://github.com/321df/OpenGlobus-INK/releases/latest/download/Globus-Atlas.blend" class="blend">Blender 工程 <svg><use href="#out"/></svg></a><button title="操作与依据" aria-label="操作与依据" id="help"><svg><use href="#i"/></svg></button><button id="menu" title="工具栏" aria-label="工具栏"><svg><use href="#list"/></svg></button></div>
+</header>
+<main>
+ <div id="left">
+  <section id="stage">
+   <div id="live" tabindex="0" aria-label="三维导航仪，可拖动旋转、滚轮缩放、点选零件"></div>
+   <div class="take">
+    <div><span id="plate">00</span><b></b><span id="type">整机与拆装</span></div>
+    <h1 id="title">整机 · 工作位</h1>
+   </div>
+   <div class="bar">
+    <button id="homeCam" title="适合窗口 (F)" aria-label="适合窗口"><svg><use href="#home"/></svg></button>
+    <button id="magnify" title="放大" aria-label="放大"><svg><use href="#plus"/></svg></button>
+    <button id="shrink" title="缩小" aria-label="缩小"><svg><use href="#minus"/></svg></button>
+    <b></b>
+    <button id="cut" title="自由剖切" aria-label="自由剖切"><svg><use href="#clip"/></svg></button>
+    <button id="full" title="专注模式 (M)" aria-label="专注模式"><svg><use href="#max"/></svg></button>
+   </div>
+   <div id="slice" class="float" hidden>
+    <div class="row"><strong>自由剖切</strong><button id="cutOff">关闭</button></div>
+    <div class="choice" id="axis"></div>
+    <input id="offset" type="range" min="-100" max="100" step="0.5" value="0" aria-label="剖切偏移">
+    <small>平面裁切不封口。查看实体剖面 <button data-go="6">06</button> <button data-go="57">57</button></small>
+   </div>
+   <button id="recall" class="float" hidden>恢复隐藏件</button>
+   <div class="ruler"><i></i><span></span></div>
+   <button id="where" title="在机架内定位，点此查看开盖视图"><canvas width="292" height="184" aria-label="整机位置"></canvas><span></span></button>
+   <div id="load"><span class="boot">读取模型</span><em id="ratio">0%</em><i><b></b></i></div>
+   <section id="photopane" hidden></section>
+   <section id="refpane" hidden></section>
+  </section>
+  <div class="notes"><div id="words"></div><button id="credit"></button></div>
+  <footer id="foot">
+   <div class="row">
+   <button id="run" title="自动演示 (空格)" aria-label="自动演示"><svg><use href="#play"/></svg></button>
+   <button id="rewind" title="回到起点" aria-label="回到起点"><svg><use href="#start"/></svg></button>
+   <div id="progress"><div class="row"><span id="playing">运行演示</span><span id="time">00:00.0 / 00:37</span></div>
+   <input type="range" id="seek" min="1" max="2221" value="1" step=".01" aria-label="演示进度"></div>
+   <select id="rate" title="速度" aria-label="速度"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select>
+   <div id="meters"><label>预设角<b id="target">054°</b></label><label>摆臂<b id="sweep">0.00°</b></label><label>极轴<b id="pole">0.00°</b></label></div>
+   </div>
+  </footer>
+ </div>
+ <aside id="side">
+  <div class="tabs"><button data-tab="visit" class="active">观察</button><button data-tab="drive">驱动</button><button data-tab="part">零件</button><button id="dismiss" aria-label="收起"><svg><use href="#x"/></svg></button></div>
+  <section id="visit" class="sidebody">
+   <div class="quick"></div>
+   <div id="exp"></div>
+   <label class="search"><svg><use href="#search"/></svg><input id="findView" placeholder="搜索 109 个视图" autocomplete="off" type="search" aria-label="搜索视图"><kbd>/</kbd></label>
+   <div id="groups"></div>
+  </section>
+  <section id="drive" class="sidebody" hidden></section>
+  <section id="part" class="sidebody" hidden></section>
+  <section id="photoside" class="sidebody" hidden></section>
+  <section id="refside" class="sidebody" hidden></section>
+ </aside>
+</main>
+<dialog id="guide"><button class="exit" aria-label="关闭"><svg><use href="#x"/></svg></button><div id="guideBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

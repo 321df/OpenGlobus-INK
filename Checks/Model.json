@@ -1,0 +1,36 @@
+{
+  "objects": 6196,
+  "physical_objects": 4759,
+  "data_blocks": 2126,
+  "instances": 2633,
+  "kinds": {
+    "MESH": 4528,
+    "FONT": 81,
+    "CURVE": 150
+  },
+  "alternates": 64,
+  "views": 109,
+  "pairs": 178,
+  "other_links": 38,
+  "motions": 261,
+  "rotating_or_moving": 1855,
+  "grades": {
+    "H": 4284,
+    "B": 435,
+    "A": 40
+  },
+  "unit": "mm",
+  "libraries": [],
+  "images": {
+    "atlas.jpg": true,
+    "Counting.png": true,
+    "DecimalRed.png": true,
+    "Latitude.png": true,
+    "Longitude.png": true,
+    "Minutes_L.png": true,
+    "Minutes_R.png": true
+  },
+  "fonts": {
+    "Liberation Sans Bold": true
+  }
+}
